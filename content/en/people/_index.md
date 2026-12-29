@@ -26,13 +26,13 @@ sections:
         ### Research Assistant
 
         **Yiyang Li**\
-        M.Sc. in Communications Engineering (in progress), Nanyang Technological University\
+        M.Sc. in Communications Engineering, Nanyang Technological University\
         Joint undergraduate program: Electronic Information Science and Technology at Northwest University and Electronic Systems Engineering at the University of Essex
 
         ### Visiting Scholar
 
         **Yuzhou Luo**\
-        The Hong Kong University of Science and Technology, ECE
+        Undergraduate student, Department of Electronic and Computer Engineering (ECE), The Hong Kong University of Science and Technology
 
         ### Postdoctoral Researchers
 
