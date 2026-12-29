@@ -898,3 +898,25 @@ html.dark .navbar-brand {
     scroll-behavior: auto !important;
   }
 }
+
+/* Temporary initials in place of the research assistant portrait. */
+#team-structure :is(#研究助理, #research-assistant) + p {
+  position: relative;
+  padding-inline-start: clamp(4.5rem, 13vw, 7rem);
+  min-height: clamp(3.5rem, 10vw, 5.5rem);
+}
+#team-structure :is(#研究助理, #research-assistant) + p::before {
+  content: "YL";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+  width: clamp(3.5rem, 10vw, 5.5rem);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e4eef7;
+  color: #265177;
+  font-size: clamp(1.15rem, 3vw, 1.6rem);
+  font-weight: 600;
+}

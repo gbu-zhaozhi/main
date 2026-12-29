@@ -1,6 +1,6 @@
 ---
 title: 'People'
-summary: 'The Principal Investigator of Zhao Lab, and the team structure for future members.'
+summary: 'Meet the principal investigator and members of Zhao Lab.'
 date: 2026-10-14
 type: landing
 
@@ -23,7 +23,16 @@ sections:
     content:
       title: 'Team Structure'
       text: |-
-        Zhao Lab is being established at the School of Advanced Engineering, Great Bay University. The group is organized into the following categories, which will be populated as members join.
+        ### Research Assistant
+
+        **Yiyang Li**\
+        M.Sc. in Communications Engineering (in progress), Nanyang Technological University\
+        Joint undergraduate program: Electronic Information Science and Technology at Northwest University and Electronic Systems Engineering at the University of Essex
+
+        ### Visiting Scholar
+
+        **Yuzhou Luo**\
+        The Hong Kong University of Science and Technology, ECE
 
         ### Postdoctoral Researchers
 
@@ -36,12 +45,4 @@ sections:
         ### Master’s Students
 
         *Openings available.* See [Openings](/en/openings/) for details.
-
-        ### Undergraduate Researchers
-
-        *Openings available.* See [Openings](/en/openings/) for details.
-
-        ### Visitors and Collaborators
-
-        *To be announced.*
 ---
