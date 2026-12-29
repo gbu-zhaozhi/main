@@ -10,13 +10,15 @@ sections:
     content:
       title: 'School Outreach'
       text: |-
-        ### Turn a Magnet, Move a Robot: How Magnetic Soft Robots Work
+        ### Shape-Shifting Magnetic Soft Robots: From Computer Design to Future Medical Applications
 
-        **24 December 2026 · Dongguan No. 13 Middle School · Speaker: Zhi Zhao**
+        **24 December 2026 · Dongguan No. 13 High School · Speaker: Zhi Zhao**
 
-        How can a strip of soft rubber crawl through a low tunnel and swim like a jellyfish? In a talk for students in grades 10 and 11, Zhi Zhao used experimental videos to show how a magnetic field bends the strip and how its shape and local magnetization determine the way it moves.
+        How can a strip of soft rubber bend into a wave in a magnetic field? Using experimental videos, Zhi Zhao showed how the orientation of magnetic particles affects the way rubber bends. He then used a soft gripper to explain how engineers design a robot’s shape and magnetization pattern on a computer.
 
-        **Design challenge**: How could an upward magnetic field bring the two tips of a soft gripper together? Students were asked to sketch a gripper, mark the magnetization directions, and compare their ideas with simulations and a demonstration of the gripper picking up a block.
+        ![Poster for the 27th Yueji Lecture at Dongguan No. 13 High School](dongguan-13.jpg)
+
+        [View full-resolution poster](https://gbu-zhaozhi.github.io/main/news/2026-12-dongguan-13/featured.jpg)
 
   - block: markdown
     id: educational-review
