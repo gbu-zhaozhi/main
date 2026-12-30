@@ -1011,4 +1011,5 @@ html.dark .navbar-brand {
   #facilities article:only-child .facility-photo { grid-row:1/4; align-self:center; }
   #facilities article:only-child h3 { margin-top:0!important; }
 }
-#team-structure figure + p { display:flow-root; }
+#team-structure figure + p:empty { display:none; }
+#team-structure p:has(> strong:first-child) { display:flow-root; margin-top:0; }
