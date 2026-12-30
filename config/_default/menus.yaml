@@ -12,7 +12,11 @@ main:
     parent: research-menu
     url: 'research/'
     weight: 10
-  - name: 'Lab & Computing Facilities'
+  - name: Patents
+    parent: research-menu
+    url: 'patents/'
+    weight: 17
+  - name: 'Computing & Experimental Facilities'
     parent: research-menu
     url: 'research/facilities/'
     weight: 20
@@ -44,7 +48,7 @@ main:
   - name: 'Courses'
     parent: teaching-menu
     url: 'education/courses/'
-    weight: 20
+    weight: 5
   - name: 'Admissions & Outreach'
     parent: teaching-menu
     url: 'education/outreach/'

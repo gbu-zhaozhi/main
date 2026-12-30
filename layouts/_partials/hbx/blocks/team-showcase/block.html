@@ -286,6 +286,9 @@
                 </div>
                 {{ end }}
                 
+                {{ if and (eq $profile.slug "me") (eq $block.id "pi") }}
+                  {{ partial "pi-honors.html" . }}
+                {{ else }}
                 {{ $bio := "" }}
                 {{ with $profile.bio }}{{ $bio = printf "%v" . }}{{ end }}
                 {{ with $bio }}
@@ -293,7 +296,8 @@
                   {{ . }}
                 </p>
                 {{ end }}
-                
+                {{ end }}
+
                 {{ $interests_raw := $profile.interests }}
                 {{ $interests := slice }}
                 {{ if reflect.IsSlice $interests_raw }}

@@ -1,5 +1,5 @@
 ---
-title: 'Lab & Computing Facilities'
+title: 'Computing & Experimental Facilities'
 summary: 'Magnetic actuation, magnetization, materials preparation, additive manufacturing, robotics, electronics, and simulation.'
 type: landing
 
@@ -7,7 +7,7 @@ sections:
   - block: markdown
     id: facilities
     content:
-      title: 'Experimental & Computational Facilities'
+      title: 'Computing & Experimental Facilities'
       text: |-
         <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">Computational Modeling & Simulation</h2>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">

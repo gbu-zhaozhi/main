@@ -373,14 +373,18 @@ html.dark .hb-pub-thumb img {
    9. Journal logo strip (journal-strip block)
    -------------------------------------------------------------------------- */
 .hb-journal-strip {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 1.5rem 2.25rem;
-  max-width: 72rem;
-  margin-left: auto;
-  margin-right: auto;
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  place-items:center;
+  gap:1.25rem .75rem;
+  max-width:51rem;
+  margin-inline:auto;
+}
+@media (max-width:760px) {
+  .hb-journal-strip { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+@media (max-width:520px) {
+  .hb-journal-strip { grid-template-columns:repeat(3,minmax(0,1fr)); }
 }
 
 .hb-journal-item {
@@ -389,7 +393,7 @@ html.dark .hb-pub-thumb img {
 }
 
 .hb-journal-item img {
-  height: 150px;
+  height: 126px;
   width: auto;
   background: #ffffff;
   border: 1px solid #e5e7eb;
@@ -1028,3 +1032,9 @@ html.dark .navbar-brand {
 #news-list a.block:is([href$="/2027-02-yiyang-li/"],[href$="/2027-01-yuzhou-luo/"]):lang(zh)::before {
   content:"欢迎加入！"; font-family:inherit; font-style:normal; font-size:8cqw; padding-left:3cqw;
 }
+
+#pi .pi-honors { text-align:left; border-top:1px solid #e2e8f0; padding:1rem 0; font-size:.9rem; }
+#pi .pi-honors h4 { font-weight:700; margin:0 0 .65rem; }
+#pi .pi-honors p { display:grid; grid-template-columns:3rem 1fr; line-height:1.5; margin:.5rem 0; }
+#pi .pi-honors time, #pi .pi-honors summary { color:#174e87; font-weight:600; }
+#pi .pi-honors summary { cursor:pointer; margin-top:.75rem; }

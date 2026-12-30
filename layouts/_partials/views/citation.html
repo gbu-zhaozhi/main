@@ -30,7 +30,10 @@
     {{ $thumb = . }}
     {{ $schematic = eq $slug "wind-structures-2020" }}
     {{ with resources.Get (printf "publication-thumbs/%s.gif" $slug) }}
-      {{ $animation = . }}
+      {{/* Keep the experiment or concept panel when the GIF depicts another result. */}}
+      {{ if not (in (slice "advanced-science-2024" "science-advances-2025" "additive-manufacturing-2025") $slug) }}
+        {{ $animation = . }}
+      {{ end }}
       {{ with index hugo.Data.publication_windows $slug }}{{ $window = . }}{{ end }}
     {{ end }}
   {{ end }}
@@ -53,7 +56,7 @@
       </span>
     {{ else }}
     {{ if and (reflect.IsImageResourceProcessable .) (ne .MediaType.SubType "gif") }}
-      {{ $t := .Fit "360x300" }}
+      {{ $t := .Fit "480x400 q94" }}
       <img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="{{ $item.Title }}" loading="lazy" decoding="async">
     {{ else }}
       <img src="{{ .RelPermalink }}" alt="{{ $item.Title }}" loading="lazy" decoding="async">

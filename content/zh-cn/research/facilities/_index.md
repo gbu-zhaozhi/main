@@ -1,5 +1,5 @@
 ---
-title: '实验设备与计算平台'
+title: '计算与实验平台'
 summary: '三维磁场与充磁、材料制备与打印、机器人测试、嵌入式控制及多物理场计算。'
 type: landing
 
@@ -7,7 +7,7 @@ sections:
   - block: markdown
     id: facilities
     content:
-      title: '实验与计算平台'
+      title: '计算与实验平台'
       text: |-
         <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">计算仿真</h2>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">

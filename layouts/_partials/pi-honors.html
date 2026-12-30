@@ -1,0 +1,12 @@
+{{ $zh := eq site.Language.Lang "zh-cn" }}
+{{ $awards := hugo.Data.authors.me.awards }}
+{{ if $zh }}{{ $awards = (index hugo.Data "zh-cn").authors.me.awards }}{{ end }}
+<p class="text-sm mb-4">{{ if $zh }}研究方向包括逆向设计、信息物理智能与自适应生物医学器件。{{ else }}Zhi Zhao studies inverse design, cyber-physical intelligence, and adaptive biomedical devices.{{ end }}</p>
+<div class="pi-honors">
+  <h4>{{ if $zh }}荣誉与奖励{{ else }}Honors & Awards{{ end }}</h4>
+  {{ range $i, $award := $awards }}
+    {{ if eq $i 3 }}<details><summary>{{ if $zh }}更多荣誉{{ else }}More honors{{ end }}</summary>{{ end }}
+    <p><time>{{ substr $award.date 0 4 }}</time><span>{{ replace $award.title "（第一作者，该奖项每年仅 1 篇）" "（第一作者）" | replaceRE "（USNCCM）Travel Award" "差旅奖" }}</span></p>
+  {{ end }}
+  {{ if gt (len $awards) 3 }}</details>{{ end }}
+</div>

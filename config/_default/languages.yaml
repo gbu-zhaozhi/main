@@ -36,7 +36,11 @@ zh-cn:
         parent: research-menu
         url: 'research/'
         weight: 10
-      - name: '实验设备与计算平台'
+      - name: 专利
+        parent: research-menu
+        url: 'patents/'
+        weight: 17
+      - name: '计算与实验平台'
         parent: research-menu
         url: 'research/facilities/'
         weight: 20
@@ -68,7 +72,7 @@ zh-cn:
       - name: '本科课程'
         parent: teaching-menu
         url: 'education/courses/'
-        weight: 20
+        weight: 5
       - name: '本科招生与科普'
         parent: teaching-menu
         url: 'education/outreach/'
