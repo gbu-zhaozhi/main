@@ -67,3 +67,6 @@ main:
     parent: join
     url: contact/
     weight: 20
+  - name: Notes
+    url: notes/
+    weight: 80

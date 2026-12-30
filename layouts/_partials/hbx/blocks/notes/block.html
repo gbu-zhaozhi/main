@@ -1,0 +1,34 @@
+<div class="lab-notes">
+  <h1>{{ .wcPage.Title }}</h1>
+  <p class="notes-intro">{{ .wcPage.Params.summary }}</p>
+  {{ range .wcBlock.content.entries }}
+    <details>
+      <summary>
+        <time datetime="{{ .month }}">{{ replace .month "-" "." }}</time>
+        <span lang="en">{{ .title }}<small lang="zh-CN">{{ .subtitle }}</small></span>
+      </summary>
+      <article>
+        <p class="notes-origin"><em lang="en">{{ .origin }}</em><br><em lang="zh-CN">{{ .source }}</em></p>
+        {{ .text | markdownify }}
+      </article>
+    </details>
+  {{ end }}
+</div>
+<style>
+.lab-notes{max-width:46rem;padding:0 1.25rem;margin:0 auto;color:#172033}
+.lab-notes h1{font-size:clamp(2rem,4vw,2.5rem);font-weight:700;letter-spacing:-.025em}
+.lab-notes .notes-intro{margin:.75rem 0 2.25rem;line-height:1.7;color:#52637a}
+.lab-notes details{border-top:1px solid #dce4ef}
+.lab-notes details:last-child{border-bottom:1px solid #dce4ef}
+.lab-notes summary{display:grid;grid-template-columns:auto 1fr auto;gap:clamp(.7rem,3vw,2rem);padding:1.25rem 0;cursor:pointer;font-size:1.1rem;line-height:1.55;font-weight:600}
+.lab-notes summary::-webkit-details-marker{display:none}
+.lab-notes summary::after{content:"+";color:#52637a;font-weight:400}
+.lab-notes details[open] summary::after{content:"−"}
+.lab-notes summary:hover,.lab-notes details[open] summary{color:#174e88}
+.lab-notes time,.lab-notes small,.lab-notes .notes-origin{display:block;color:#586981;font-size:.92rem;font-weight:400}
+.lab-notes time{font-variant-numeric:tabular-nums;padding-top:.14rem}
+.lab-notes small{margin-top:.25rem}
+.lab-notes article{line-height:1.85;padding-bottom:1.5rem}
+.lab-notes article p{margin-bottom:1.15rem}
+.lab-notes .notes-origin{border-left:2px solid #dce4ef;padding-left:1rem;margin:.35rem 0 1.6rem}
+</style>
