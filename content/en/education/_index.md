@@ -19,8 +19,6 @@ sections:
 
         How can a fixed amount of material make a structure as stiff as possible? Our review collects teaching papers and publicly available code for structural and multidisciplinary optimization. Try changing the loads and supports to see how the design evolves.
 
-        [Explore Oded Amir’s MATLAB examples on GitHub ↗](https://github.com/odedamir/topopt-mgcg-matlab)
-
         ![A comprehensive review of educational articles on structural and multidisciplinary optimization](educational-review.jpg)
 
         **Chao Wang, Zhi Zhao, Ming Zhou, Ole Sigmund, and X. Shelly Zhang.** “A comprehensive review of educational articles on structural and multidisciplinary optimization.” *Structural and Multidisciplinary Optimization*, Vol. 64, pp. 2827–2880, 2021.

@@ -18,8 +18,6 @@ sections:
 
         从一个简单的问题入手：材料用量有限时，怎样布置材料才能提高结构刚度？我们在综述中整理了结构与多学科优化的教学论文和公开代码，方便读者动手比较不同载荷和支撑条件下的设计。
 
-        [Oded Amir 的拓扑优化 MATLAB 示例代码 ↗](https://github.com/odedamir/topopt-mgcg-matlab)
-
         ![结构与多学科优化教育教学论文综述](educational-review.jpg)
 
         **Chao Wang, Zhi Zhao, Ming Zhou, Ole Sigmund, and X. Shelly Zhang.** “A comprehensive review of educational articles on structural and multidisciplinary optimization.” *Structural and Multidisciplinary Optimization*, Vol. 64, pp. 2827–2880, 2021.

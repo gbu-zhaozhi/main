@@ -1007,3 +1007,29 @@ html.dark .navbar-brand {
   .area-papers article { grid-template-columns:1fr; gap:.8rem; }
   .area-papers article img { max-height:7rem; }
 }
+
+#invited-talks .talk-list { max-width:65rem; margin:auto; padding:0 1.5rem; }
+.talk-list h2 { text-align:center; }
+.talk-list article { display:grid; grid-template-columns:12rem 1fr; gap:2rem; align-items:center; padding:2rem 0; }
+.talk-list article + article { border-top:1px solid #dce5ef; }
+.talk-list h3 { font-size:1.3rem; font-weight:650; line-height:1.4; }
+.talk-list p { margin:.85rem 0; line-height:1.65; }
+.talk-list a { display:inline-block; color:#174e87; font-weight:600; font-size:.95rem; }
+.talk-list a + a { margin-left:1rem; }
+.talk-art { text-align:center; }
+.talk-art img { width:auto; height:auto; max-height:17rem; max-width:100%; margin:0 auto .7rem; box-shadow:0 3px 15px #17355620; }
+.talk-list a:hover { text-decoration:underline; }
+@media(max-width:690px) {
+  .talk-list article { grid-template-columns:1fr; gap:1rem; }
+  .talk-art img { max-height:14rem; }
+}
+#dongguan-13 img[src*="dongguan-13"] { display:block; width:min(100%, 16rem); height:auto; margin:1.25rem auto; }
+
+#facilities .facility-photo { margin:0; text-align:center; }
+#facilities .facility-photo img { display:block; width:100%; height:12rem; object-fit:contain; margin:0; background:#f5f7fa; border-radius:.65rem; }
+#facilities .facility-photo figcaption { font-size:.8rem; color:#50647c; margin:.5rem 0 0; line-height:1.5; }
+@media(min-width:760px) {
+  #facilities article:only-child { display:grid; grid-template-columns:minmax(12rem,32%) 1fr; column-gap:1.5rem; }
+  #facilities article:only-child .facility-photo { grid-row:1/4; align-self:center; }
+  #facilities article:only-child h3 { margin-top:0!important; }
+}

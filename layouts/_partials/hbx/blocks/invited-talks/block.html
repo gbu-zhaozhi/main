@@ -1,0 +1,26 @@
+{{ $zh := eq site.Language.Lang "zh-cn" }}
+<div class="talk-list">
+  <h2>{{ .wcBlock.content.title }}</h2>
+  {{ range .wcBlock.content.items }}
+    {{ $image := resources.Get (printf "media/talks/%s" .image) }}
+    {{ $full := $image.Fit "1600x2400 webp q92" }}
+    {{ $thumb := $image.Fit "460x560 webp q87" }}
+    <article>
+      <a class="talk-art" href="{{ $full.RelPermalink }}">
+        <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="">
+        {{ .caption }} ↗
+      </a>
+      <div>
+        <h3>{{ .heading }}</h3>
+        <p><strong>{{ .when }}</strong><br>{{ .venue }}</p>
+        <p>{{ .description }}</p>
+        {{ with .program }}
+          {{ with resources.Get (printf "media/talks/%s" .) }}<a href="{{ .RelPermalink }}">{{ if $zh }}会议议程{{ else }}Program{{ end }} ↗</a>{{ end }}
+        {{ end }}
+        {{ with .abstract }}
+          {{ with resources.Get (printf "media/talks/%s" .) }}<a href="{{ .RelPermalink }}">{{ if $zh }}报告摘要{{ else }}Talk abstract{{ end }} ↗</a>{{ end }}
+        {{ end }}
+      </div>
+    </article>
+  {{ end }}
+</div>
