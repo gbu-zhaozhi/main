@@ -12,7 +12,9 @@ sections:
       title: '[Zhao Lab]'
       motto: 'Designing Matter, Enabling Intelligence.'
       motto_sub: '设计物质，赋予智能'
-      text: '**智能材料与结构的设计优化。** 我们发展面向力学及多物理场问题的逆向设计框架，将理论计算、增材制造制备与实验表征紧密结合。'
+      subtitle_lines:
+        - '万物趋于无序，设计赋予秩序。'
+        - '于物理与计算之间，塑物之形，启物之智。'
       primary_action:
         text: '了解研究方向'
         url: '/zh-cn/research/'
