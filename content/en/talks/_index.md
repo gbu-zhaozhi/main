@@ -16,12 +16,12 @@ sections:
         **December 21, 2026 · Dongguan, Guangdong**\
         School of Science Seminar, Great Bay University
 
-        How can an external magnetic field make a soft device perform a prescribed motion? Zhi Zhao discussed how to optimize geometry and magnetization together and translate the resulting design into a printable structure.
+        The seminar explored the computational mathematics of topology optimization and how to solve large structural design problems efficiently.
 
         ### Optimizing Magnetic Soft Materials: From Programmable Responses to Medical Robots
 
         **October 31, 2026 · Ningbo, Zhejiang**\
         2026 Seminar on Multi-Field Coupling Mechanics of Electronic and Electromagnetic Devices
 
-        Zhi Zhao presented a method for designing continuously varying magnetization directions and fabricating the resulting structures by direct ink writing. A wirelessly controlled robot for mechanical stimulation illustrated the process from optimization to experimental validation.
+        Zhao traced his doctoral work on magnetic soft materials through four stages: modeling, optimization, fabrication, and robotic applications.
 ---
