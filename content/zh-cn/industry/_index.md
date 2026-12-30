@@ -9,7 +9,7 @@ sections:
     content:
       title: '校企合作'
       text: |-
-        ### 东莞市望核科技有限公司
+        ### <img class="wanghe-logo" src="../../uploads/wanghe-logo.png" width="233" height="231" alt="" loading="lazy">东莞市望核科技有限公司
 
         **机械装备结构优化**
 

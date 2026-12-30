@@ -9,7 +9,7 @@ sections:
     content:
       title: 'Industry Partnerships'
       text: |-
-        ### Wanghe (东莞市望核科技有限公司)
+        ### <img class="wanghe-logo" src="../uploads/wanghe-logo.png" width="233" height="231" alt="" loading="lazy">Wanghe (东莞市望核科技有限公司)
 
         **Structural optimization of machinery**
 

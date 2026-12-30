@@ -936,3 +936,12 @@ html.dark .navbar-brand {
 #team-structure figure:has(img[src*="yuzhou-luo"]) ~ h3 {
   clear: both;
 }
+
+:is(#funding, #industry) .prose img.wanghe-logo {
+  display: inline-block;
+  width: 2.8em;
+  height: auto;
+  margin: 0 .2em 0 0;
+  vertical-align: middle;
+  border-radius: .35em;
+}

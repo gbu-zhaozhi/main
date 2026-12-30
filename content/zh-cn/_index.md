@@ -142,5 +142,5 @@ sections:
     content:
       title: '基金支持'
       text: |-
-        衷心感谢**大湾区大学**和**东莞市望核科技有限公司**对赵志课题组科研工作的资助与支持。
+        衷心感谢**大湾区大学**和<strong><img class="wanghe-logo" src="../uploads/wanghe-logo.png" width="233" height="231" alt="" loading="lazy">东莞市望核科技有限公司</strong>对赵志课题组科研工作的资助与支持。
 ---

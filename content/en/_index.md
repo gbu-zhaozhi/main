@@ -141,5 +141,5 @@ sections:
     content:
       title: 'Funding'
       text: |-
-        We gratefully acknowledge **Great Bay University** and **Wanghe (东莞市望核科技有限公司)** for their financial support of our research.
+        We gratefully acknowledge **Great Bay University** and **<img class="wanghe-logo" src="uploads/wanghe-logo.png" width="233" height="231" alt="" loading="lazy">Wanghe (东莞市望核科技有限公司)** for their financial support of our research.
 ---
