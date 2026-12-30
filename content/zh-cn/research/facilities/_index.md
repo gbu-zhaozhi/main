@@ -9,8 +9,57 @@ sections:
     content:
       title: '实验与计算平台'
       text: |-
+        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">计算仿真</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
+          <article id="workstation" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
+            <figure style="margin:0">
+              <!-- Optional equipment photograph and figcaption can replace this icon. -->
+              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3ZM8 21h8M12 17v4M6 13l4-5 4 4 4-6"/></svg>
+              <!-- <figcaption>Photo caption</figcaption> -->
+            </figure>
+            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">高性能计算工作站</h3>
+            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">本地计算节点 · FEniCSx 与 JAX</p>
+            <p style="font-size:1rem;line-height:1.65;margin:0">自研可微多物理场软件支持基于伴随法的大规模拓扑优化、接触仿真，以及基于物质点法的大变形流固耦合（MPM-FSI）模拟。</p>
+          </article>
+        </div>
+        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">材料制备</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
+          <article id="materials" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
+            <figure style="margin:0">
+              <!-- Optional equipment photograph and figcaption can replace this icon. -->
+              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8M10 3v7L3 20q0 1 1 1h16q1 0 1-1L14 10V3M7 15h10M10 18h1"/></svg>
+              <!-- <figcaption>Photo caption</figcaption> -->
+            </figure>
+            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">软材料制备平台</h3>
+            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">磁粉配料设备、行星式脱泡机、干燥烤箱与磁力加热搅拌台</p>
+            <p style="font-size:1rem;line-height:1.65;margin:0">用于硅胶、水凝胶和功能墨水的配料、混合、脱泡与热固化，以及磁性复合材料的制备。</p>
+          </article>
+        </div>
+        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">增材制造</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
+          <article id="diw" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
+            <figure style="margin:0">
+              <!-- Optional equipment photograph and figcaption can replace this icon. -->
+              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v5l-4 4h-4L6 8ZM12 12v3M5 18h14M3 21h18M6 8h12"/></svg>
+              <!-- <figcaption>Photo caption</figcaption> -->
+            </figure>
+            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">直写式 4D 打印系统</h3>
+            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">森工科技 · 直接墨水书写（DIW）</p>
+            <p style="font-size:1rem;line-height:1.65;margin:0">直接挤出剪切变稀墨水、水凝胶、磁响应弹性体和生物膜材料，制备具有孔隙梯度的复杂结构和可响应外部刺激而变形的器件原型。</p>
+          </article>
+          <article id="dual-nozzle" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
+            <figure style="margin:0">
+              <!-- Optional equipment photograph and figcaption can replace this icon. -->
+              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v6l-3 3H6L3 9ZM14 3h7v6l-3 3h-1l-3-3ZM6.5 12v3M17.5 12v3M3 20h18M6 17h12"/></svg>
+              <!-- <figcaption>Photo caption</figcaption> -->
+            </figure>
+            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">双喷头多材料 3D 打印机</h3>
+            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">拓竹 · Bambu Lab H2D</p>
+            <p style="font-size:1rem;line-height:1.65;margin:0">快速制作刚性模具、实验支架、装配与充磁夹具，以及多材料辅助结构。</p>
+          </article>
+        </div>
         <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">磁场驱动与充磁</h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:stretch">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="coils" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure style="margin:0">
               <!-- Optional equipment photograph and figcaption can replace this icon. -->
@@ -38,41 +87,8 @@ sections:
             <p style="font-size:1rem;line-height:1.65;margin:0">利用瞬态强磁场为掺有钕铁硼（NdFeB）磁粉的软材料和器件充磁，按设计设定磁化方向。</p>
           </article>
         </div>
-        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">增材制造</h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:stretch">
-          <article id="diw" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
-            <figure style="margin:0">
-              <!-- Optional equipment photograph and figcaption can replace this icon. -->
-              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v5l-4 4h-4L6 8ZM12 12v3M5 18h14M3 21h18M6 8h12"/></svg>
-              <!-- <figcaption>Photo caption</figcaption> -->
-            </figure>
-            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">直写式 4D 打印系统</h3>
-            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">森工科技 · 直接墨水书写（DIW）</p>
-            <p style="font-size:1rem;line-height:1.65;margin:0">直接挤出剪切变稀墨水、水凝胶、磁响应弹性体和生物膜材料，制备具有孔隙梯度的复杂结构和可响应外部刺激而变形的器件原型。</p>
-          </article>
-          <article id="dual-nozzle" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
-            <figure style="margin:0">
-              <!-- Optional equipment photograph and figcaption can replace this icon. -->
-              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v6l-3 3H6L3 9ZM14 3h7v6l-3 3h-1l-3-3ZM6.5 12v3M17.5 12v3M3 20h18M6 17h12"/></svg>
-              <!-- <figcaption>Photo caption</figcaption> -->
-            </figure>
-            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">双喷头多材料 3D 打印机</h3>
-            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">拓竹 · Bambu Lab H2D</p>
-            <p style="font-size:1rem;line-height:1.65;margin:0">快速制作刚性模具、实验支架、装配与充磁夹具，以及多材料辅助结构。</p>
-          </article>
-        </div>
-        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">材料制备与自动化测试</h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:stretch">
-          <article id="materials" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
-            <figure style="margin:0">
-              <!-- Optional equipment photograph and figcaption can replace this icon. -->
-              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8M10 3v7L3 20q0 1 1 1h16q1 0 1-1L14 10V3M7 15h10M10 18h1"/></svg>
-              <!-- <figcaption>Photo caption</figcaption> -->
-            </figure>
-            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">软材料制备平台</h3>
-            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">磁粉配料设备、行星式脱泡机、干燥烤箱与磁力加热搅拌台</p>
-            <p style="font-size:1rem;line-height:1.65;margin:0">用于硅胶、水凝胶和功能墨水的配料、混合、脱泡与热固化，以及磁性复合材料的制备。</p>
-          </article>
+        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">自动化测试</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="robot" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure style="margin:0">
               <!-- Optional equipment photograph and figcaption can replace this icon. -->
@@ -84,8 +100,8 @@ sections:
             <p style="font-size:1rem;line-height:1.65;margin:0">辅助自动取放样品、定位传感器和探头、执行重复测试，并用于机器人系统集成验证。</p>
           </article>
         </div>
-        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">电子控制与计算仿真</h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:stretch">
+        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">电子控制</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="electronics" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure style="margin:0">
               <!-- Optional equipment photograph and figcaption can replace this icon. -->
@@ -95,16 +111,6 @@ sections:
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">电子与嵌入式实验平台</h3>
             <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">直流稳压电源、信号发生器、面包板及调试工具</p>
             <p style="font-size:1rem;line-height:1.65;margin:0">搭建嵌入式控制电路，调理传感器信号，调试固件并验证驱动硬件。</p>
-          </article>
-          <article id="workstation" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
-            <figure style="margin:0">
-              <!-- Optional equipment photograph and figcaption can replace this icon. -->
-              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3ZM8 21h8M12 17v4M6 13l4-5 4 4 4-6"/></svg>
-              <!-- <figcaption>Photo caption</figcaption> -->
-            </figure>
-            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">高性能计算工作站</h3>
-            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">本地计算节点 · FEniCSx 与 JAX</p>
-            <p style="font-size:1rem;line-height:1.65;margin:0">自研可微多物理场软件支持基于伴随法的大规模拓扑优化、接触仿真，以及基于物质点法的大变形流固耦合（MPM-FSI）模拟。</p>
           </article>
         </div>
 ---

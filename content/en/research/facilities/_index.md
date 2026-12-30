@@ -9,8 +9,57 @@ sections:
     content:
       title: 'Experimental & Computational Facilities'
       text: |-
-        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">Magnetic actuation and magnetization</h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:stretch">
+        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">Computational Modeling & Simulation</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
+          <article id="workstation" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
+            <figure style="margin:0">
+              <!-- Optional equipment photograph and figcaption can replace this icon. -->
+              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3ZM8 21h8M12 17v4M6 13l4-5 4 4 4-6"/></svg>
+              <!-- <figcaption>Photo caption</figcaption> -->
+            </figure>
+            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">High-Performance Workstation</h3>
+            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">Local computing resources · FEniCSx and JAX</p>
+            <p style="font-size:1rem;line-height:1.65;margin:0">Our in-house differentiable multiphysics software supports large-scale adjoint-based topology optimization, contact simulation, and fluid–structure interaction with large deformations using the material point method (MPM-FSI).</p>
+          </article>
+        </div>
+        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">Materials Preparation</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
+          <article id="materials" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
+            <figure style="margin:0">
+              <!-- Optional equipment photograph and figcaption can replace this icon. -->
+              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8M10 3v7L3 20q0 1 1 1h16q1 0 1-1L14 10V3M7 15h10M10 18h1"/></svg>
+              <!-- <figcaption>Photo caption</figcaption> -->
+            </figure>
+            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">Soft Material Preparation</h3>
+            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">Powder dispensing, planetary degassing, drying oven, and heated magnetic stirring</p>
+            <p style="font-size:1rem;line-height:1.65;margin:0">We formulate, mix, degas, and cure silicones, hydrogels, and functional inks, and prepare magnetic composites.</p>
+          </article>
+        </div>
+        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">Additive Manufacturing</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
+          <article id="diw" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
+            <figure style="margin:0">
+              <!-- Optional equipment photograph and figcaption can replace this icon. -->
+              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v5l-4 4h-4L6 8ZM12 12v3M5 18h14M3 21h18M6 8h12"/></svg>
+              <!-- <figcaption>Photo caption</figcaption> -->
+            </figure>
+            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">DIW 4D Printing System</h3>
+            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">Sengong Technology · Direct ink writing</p>
+            <p style="font-size:1rem;line-height:1.65;margin:0">We extrude shear-thinning inks, hydrogels, magnetic elastomers, and biofilm materials to create structures with graded porosity and prototypes that change shape in response to external stimuli.</p>
+          </article>
+          <article id="dual-nozzle" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
+            <figure style="margin:0">
+              <!-- Optional equipment photograph and figcaption can replace this icon. -->
+              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v6l-3 3H6L3 9ZM14 3h7v6l-3 3h-1l-3-3ZM6.5 12v3M17.5 12v3M3 20h18M6 17h12"/></svg>
+              <!-- <figcaption>Photo caption</figcaption> -->
+            </figure>
+            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">Dual-Nozzle 3D Printer</h3>
+            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">Bambu Lab · H2D</p>
+            <p style="font-size:1rem;line-height:1.65;margin:0">Dual-nozzle printing enables rapid fabrication of rigid molds, experimental stands, assembly and magnetization fixtures, and multi-material supports.</p>
+          </article>
+        </div>
+        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">Magnetic Actuation & Magnetization</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="coils" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure style="margin:0">
               <!-- Optional equipment photograph and figcaption can replace this icon. -->
@@ -38,41 +87,8 @@ sections:
             <p style="font-size:1rem;line-height:1.65;margin:0">A high-voltage capacitor discharge generates a brief, strong magnetic pulse to magnetize soft materials and devices containing NdFeB particles and set their magnetization direction.</p>
           </article>
         </div>
-        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">Additive manufacturing</h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:stretch">
-          <article id="diw" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
-            <figure style="margin:0">
-              <!-- Optional equipment photograph and figcaption can replace this icon. -->
-              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v5l-4 4h-4L6 8ZM12 12v3M5 18h14M3 21h18M6 8h12"/></svg>
-              <!-- <figcaption>Photo caption</figcaption> -->
-            </figure>
-            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">DIW 4D Printing System</h3>
-            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">Sengong Technology · Direct ink writing</p>
-            <p style="font-size:1rem;line-height:1.65;margin:0">We extrude shear-thinning inks, hydrogels, magnetic elastomers, and biofilm materials to create structures with graded porosity and prototypes that change shape in response to external stimuli.</p>
-          </article>
-          <article id="dual-nozzle" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
-            <figure style="margin:0">
-              <!-- Optional equipment photograph and figcaption can replace this icon. -->
-              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v6l-3 3H6L3 9ZM14 3h7v6l-3 3h-1l-3-3ZM6.5 12v3M17.5 12v3M3 20h18M6 17h12"/></svg>
-              <!-- <figcaption>Photo caption</figcaption> -->
-            </figure>
-            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">Dual-Nozzle 3D Printer</h3>
-            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">Bambu Lab · H2D</p>
-            <p style="font-size:1rem;line-height:1.65;margin:0">Dual-nozzle printing enables rapid fabrication of rigid molds, experimental stands, assembly and magnetization fixtures, and multi-material supports.</p>
-          </article>
-        </div>
-        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">Materials preparation and automated testing</h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:stretch">
-          <article id="materials" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
-            <figure style="margin:0">
-              <!-- Optional equipment photograph and figcaption can replace this icon. -->
-              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8M10 3v7L3 20q0 1 1 1h16q1 0 1-1L14 10V3M7 15h10M10 18h1"/></svg>
-              <!-- <figcaption>Photo caption</figcaption> -->
-            </figure>
-            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">Soft Material Preparation</h3>
-            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">Powder dispensing, planetary degassing, drying oven, and heated magnetic stirring</p>
-            <p style="font-size:1rem;line-height:1.65;margin:0">We formulate, mix, degas, and cure silicones, hydrogels, and functional inks, and prepare magnetic composites.</p>
-          </article>
+        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">Automated Testing</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="robot" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure style="margin:0">
               <!-- Optional equipment photograph and figcaption can replace this icon. -->
@@ -84,8 +100,8 @@ sections:
             <p style="font-size:1rem;line-height:1.65;margin:0">The arm handles samples, positions sensors and probes, and repeats test cycles. It also supports integration tests for robotic systems.</p>
           </article>
         </div>
-        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">Electronics and computational modeling</h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:stretch">
+        <h2 style="margin:1.8rem 0 1rem;font-size:1.35rem;line-height:1.35">Electronics & Control</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="electronics" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure style="margin:0">
               <!-- Optional equipment photograph and figcaption can replace this icon. -->
@@ -95,16 +111,6 @@ sections:
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">Electronics &amp; Embedded Systems Bench</h3>
             <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">Regulated DC power supply, signal generator, breadboards, and debugging tools</p>
             <p style="font-size:1rem;line-height:1.65;margin:0">We prototype embedded control circuits, condition sensor signals, debug firmware, and verify actuator drive electronics.</p>
-          </article>
-          <article id="workstation" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
-            <figure style="margin:0">
-              <!-- Optional equipment photograph and figcaption can replace this icon. -->
-              <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" style="display:block;padding:10px;background:#eaf2fc;color:#174c87;border-radius:14px" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3ZM8 21h8M12 17v4M6 13l4-5 4 4 4-6"/></svg>
-              <!-- <figcaption>Photo caption</figcaption> -->
-            </figure>
-            <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">High-Performance Workstation</h3>
-            <p style="font-size:.94rem;line-height:1.55;margin:0 0 .75rem;color:#285981;font-weight:600">Local computing resources · FEniCSx and JAX</p>
-            <p style="font-size:1rem;line-height:1.65;margin:0">Our in-house differentiable multiphysics software supports large-scale adjoint-based topology optimization, contact simulation, and fluid–structure interaction with large deformations using the material point method (MPM-FSI).</p>
           </article>
         </div>
 ---
