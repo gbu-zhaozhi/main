@@ -21,7 +21,7 @@ authors:
 ---
 In our work, **cyber-physical intelligence** describes how a system adapts through both computation and the mechanics of its body. Algorithms adjust commands using sensor data, while the shape and stiffness of the material let it respond directly to its surroundings.
 
-Imagine a magnetic soft gripper that needs to hold the fruit without bruising it.
+Imagine a magnetic soft gripper that needs to hold a strawberry without bruising it.
 
 - **Physical response.** A magnetic field bends the fingers. On contact, the soft fingers conform to the fruit without the controller specifying every bend.
 - **Computation and feedback.** Sensors convert deformation into electrical signals. A controller uses those signals to estimate contact and adjusts the magnetic field to tighten or relax the grip. The resulting motion generates new feedback.
