@@ -101,6 +101,7 @@
               </svg>
             </span>
         <ul
+          {{ if eq .Identifier "join" }}style="right:0;left:auto"{{ end }}
           class="nav-dropdown-list lg:group-hover:visible lg:group-hover:opacity-100">
           {{ range .Children }}
           {{ $childURL := .URL | absLangURL }}
