@@ -945,3 +945,12 @@ html.dark .navbar-brand {
   vertical-align: middle;
   border-radius: .35em;
 }
+
+/* Leave a small margin around portrait posters, including on hover. */
+#news-list img.object-contain {
+  object-fit: contain;
+  padding: 2.5%;
+  background: linear-gradient(115deg, #d8e9fb, #f3f8ff 48%, #dceafa);
+  scale: 1;
+  transform: none;
+}

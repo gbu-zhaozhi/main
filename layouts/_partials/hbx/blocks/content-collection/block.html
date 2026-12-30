@@ -282,7 +282,11 @@
   {{ partial "functions/render_view" (dict "fragment" "start" "page" $block "item" . "view" $view "config" $config) }}
 
   {{ range $index, $item := $query }}
-    {{ partial "functions/render_view" (dict "page" $block "item" . "view" $view "index" $index "config" $config) }}
+    {{ $itemConfig := $config }}
+    {{ if and (eq $view "card") ($item.Param "image.fit_card") }}
+      {{ $itemConfig = merge $config (dict "fill_image" false) }}
+    {{ end }}
+    {{ partial "functions/render_view" (dict "page" $block "item" . "view" $view "index" $index "config" $itemConfig) }}
   {{end}}
 
   {{ partial "functions/render_view" (dict "fragment" "end" "page" $block "item" . "view" $view) }}

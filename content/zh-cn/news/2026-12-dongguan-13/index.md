@@ -6,7 +6,7 @@ publishDate: 2026-12-24
 profile: false
 image:
   preview_only: true
-  focal_point: Top
+  fit_card: true
 tags:
   - 科普讲座
 ---
