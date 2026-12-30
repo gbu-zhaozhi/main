@@ -11,7 +11,6 @@ sections:
       eyebrow: '大湾区大学 · 先进工程学院'
       title: '[Zhao Lab]'
       motto: 'Designing Matter, Enabling Intelligence.'
-      motto_sub: '设计物质，赋予智能'
       subtitle_lines:
         - '万物趋于无序，设计赋予秩序。'
         - '于物理与计算之间，塑物之形，启物之智。'
