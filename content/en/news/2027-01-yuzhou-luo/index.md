@@ -4,6 +4,9 @@ summary: 'Yuzhou Luo, an undergraduate in Electronic and Computer Engineering at
 date: 2026-12-30
 publishDate: 2026-12-30
 profile: false
+image:
+  preview_only: true
+  fit_card: true
 tags: [People]
 ---
 

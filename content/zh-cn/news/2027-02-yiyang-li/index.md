@@ -4,6 +4,9 @@ summary: '李沂阳将于 2027 年 2 月起加入课题组，担任研究助理�
 date: 2026-12-30
 publishDate: 2026-12-30
 profile: false
+image:
+  preview_only: true
+  fit_card: true
 tags: [团队动态]
 ---
 

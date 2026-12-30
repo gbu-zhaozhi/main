@@ -4,6 +4,9 @@ summary: 'Yiyang Li will join Zhao Lab as a research assistant in February 2027.
 date: 2026-12-30
 publishDate: 2026-12-30
 profile: false
+image:
+  preview_only: true
+  fit_card: true
 tags: [People]
 ---
 

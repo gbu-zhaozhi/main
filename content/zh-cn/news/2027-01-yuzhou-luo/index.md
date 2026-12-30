@@ -4,6 +4,9 @@ summary: '香港科技大学电子及计算机工程系本科生罗宇舟将于 
 date: 2026-12-30
 publishDate: 2026-12-30
 profile: false
+image:
+  preview_only: true
+  fit_card: true
 tags: [团队动态]
 ---
 

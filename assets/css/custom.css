@@ -1008,3 +1008,23 @@ html.dark .navbar-brand {
 @media(max-width:690px) {
   .member-grid { grid-template-columns:1fr; max-width:20rem; }
 }
+/* Welcome covers on the two new-member news cards. */
+#news-list a.block:is([href$="/2027-02-yiyang-li/"],[href$="/2027-01-yuzhou-luo/"]) {
+  position:absolute; inset:0; container-type:inline-size;
+  background:url("../media/welcome-sparks.svg") center/cover no-repeat,linear-gradient(115deg,#f3f8ff,#d7e8ff);
+}
+#news-list a.block[href$="/2027-01-yuzhou-luo/"] {
+  background-image:url("../media/welcome-sparks.svg"),linear-gradient(115deg,#f1fbff,#ceedea);
+}
+#news-list a.block:is([href$="/2027-02-yiyang-li/"],[href$="/2027-01-yuzhou-luo/"])::before {
+  content:"Welcome!"; position:absolute; left:0; width:58%; top:50%; transform:translateY(-50%);
+  text-align:center; color:#17477c; font:italic bold 8.6cqw Georgia,serif;
+}
+#news-list img.object-contain:is([src*="2027-02-yiyang-li"],[src*="2027-01-yuzhou-luo"]) {
+  inset:12% 13% auto auto!important; width:30%!important; height:76%!important;
+  background:white; border:.7cqw solid white; padding:0; border-radius:4cqw;
+  box-shadow:0 1cqw 3cqw #17477c21;
+}
+#news-list a.block:is([href$="/2027-02-yiyang-li/"],[href$="/2027-01-yuzhou-luo/"]):lang(zh)::before {
+  content:"欢迎加入！"; font-family:inherit; font-style:normal; font-size:8cqw; padding-left:3cqw;
+}
