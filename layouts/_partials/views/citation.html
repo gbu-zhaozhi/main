@@ -20,17 +20,28 @@
 
 {{/* Zhao Lab: paper figure as a small thumbnail on the left. */}}
 {{ $thumb := partial "functions/get_featured_image.html" $item }}
+{{/* Both languages use the same single-result thumbnail, independently of the full paper figure. */}}
+{{ $schematic := false }}
+{{ if and (reflect.IsMap .page) (eq .page.id "publications-list") }}
+  {{ $slug := path.Base (strings.TrimRight "/" $item.File.Dir) }}
+  {{ with resources.Get (printf "publication-thumbs/%s.jpg" $slug) }}
+    {{ $thumb = . }}
+    {{ $schematic = eq $slug "wind-structures-2020" }}
+  {{ end }}
+{{ end }}
 
 <div class="pub-list-item view-citation hb-pub-item" style="margin-bottom: 1.5rem">
 
   {{ with $thumb }}
   <a class="hb-pub-thumb" href="{{ $title_href }}"{{ if $title_is_pdf }} target="_blank" rel="noopener" download{{ end }}>
-    {{ if reflect.IsImageResourceProcessable . }}
+    {{/* GIF: skip processing to preserve animation frames */}}
+    {{ if and (reflect.IsImageResourceProcessable .) (ne .MediaType.SubType "gif") }}
       {{ $t := .Fit "360x300" }}
       <img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="{{ $item.Title }}" loading="lazy" decoding="async">
     {{ else }}
       <img src="{{ .RelPermalink }}" alt="{{ $item.Title }}" loading="lazy" decoding="async">
     {{ end }}
+    {{ if $schematic }}<span style="display:block;text-align:center;font-size:.75rem;color:#526276">{{ if eq site.Language.Lang "zh-cn" }}示意图{{ else }}Schematic{{ end }}</span>{{ end }}
   </a>
   {{ end }}
 
