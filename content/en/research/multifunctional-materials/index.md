@@ -1,6 +1,6 @@
 ---
-title: 'Cyber-Physical Intelligence'
-summary: 'Algorithms and materials share a task. A soft gripper, for example, can conform to an object while a controller uses sensor feedback to adjust its grip.'
+title: 'Cyber-Physical Intelligence for Sensing and Adaptive Control'
+summary: 'We study how material mechanics and feedback control work together. In a soft gripper, flexible fingers conform to an object while a controller adjusts grip force using deformation signals.'
 diagram_alt: 'A controller sends commands to a soft gripper and receives sensor feedback.'
 date: 2026-10-14
 weight: 30

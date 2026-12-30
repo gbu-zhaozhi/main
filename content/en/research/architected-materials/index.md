@@ -1,6 +1,6 @@
 ---
-title: 'Inverse Design'
-summary: 'We start with a desired motion or mechanical response and work backwards to find the geometry and material distribution that produce it.'
+title: 'Inverse Design of Mechanical Structures'
+summary: 'We use topology optimization to find the geometry and material distribution that give a structure the desired stiffness, deformation, or load capacity.'
 diagram_alt: 'A target force–displacement curve guides the design of a lattice.'
 date: 2026-10-14
 weight: 20

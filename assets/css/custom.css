@@ -295,6 +295,18 @@ html.dark .hb-amap-infowin-title {
   background-color: #0b1526; /* matches the dark banner while the image loads */
 }
 
+.hb-hero-subtitle {
+  margin-inline: calc(50% - min(32rem, 50vw - 1.5rem));
+  font-size: clamp(1.125rem, 1.9vw, 1.25rem);
+  line-height: 1.55;
+  color: rgba(255, 255, 255, .82);
+}
+.hb-hero-subtitle span { display: block; text-wrap: balance; }
+.hb-hero-subtitle span:first-child { font-weight: 500; color: white; }
+@media (max-width: 60rem) {
+  .hb-hero-subtitle span + span { margin-top: .45em; }
+}
+
 .hb-hero-banner-bg {
   position: absolute;
   inset: 0;

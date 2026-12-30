@@ -180,7 +180,11 @@
     {{ with $motto_sub }}
     <p class="mt-2 text-base tracking-widest text-white/70 sm:text-lg">{{ . }}</p>
     {{ end }}
-    {{ with $text }}
+    {{ with $content.subtitle_lines }}
+    <p class="hb-hero-subtitle mt-6">
+      {{ range . }}<span>{{ . }}</span>{{ end }}
+    </p>
+    {{ else with $text }}
     <div class="mx-auto mt-6 max-w-3xl text-lg leading-8 text-white/85 sm:text-xl">{{ . | safeHTML }}</div>
     {{ end }}
     {{ if or $pa_url $sa_url }}

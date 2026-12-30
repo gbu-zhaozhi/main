@@ -14,7 +14,7 @@ sections:
     content:
       title: 'Research Areas'
       text: |-
-        We design materials and structures for a desired mechanical response, study how they can share tasks with control algorithms, and apply these ideas to biomedical devices that adapt to moving tissue.
+        We design mechanical structures for a target response and study how materials, sensors, and control algorithms work together in soft robots and adaptive biomedical devices.
 
   - block: research-papers
     id: research-areas

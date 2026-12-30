@@ -11,7 +11,9 @@ sections:
       eyebrow: 'At Great Bay University · School of Advanced Engineering'
       title: '[Zhao Lab]'
       motto: 'Designing Matter, Enabling Intelligence.'
-      text: 'We develop inverse design frameworks for mechanics and multiphysics problems, connecting theory, computation, additive manufacturing, and experimental validation — toward intelligent materials and structures.'
+      subtitle_lines:
+        - 'Entropy pulls the universe toward disorder. We design the opposite.'
+        - 'At the boundary of physics and computation, we encode order into matter and autonomy into form.'
       primary_action:
         text: 'Explore our research'
         url: '/research/'

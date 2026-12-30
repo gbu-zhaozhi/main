@@ -1,6 +1,6 @@
 ---
-title: 'Adaptive Biomedical Devices'
-summary: 'We design flexible devices that conform to moving tissue and study how magnetic fields can deliver controlled mechanical stimulation without wires.'
+title: 'Soft Robotics and Adaptive Biomedical Devices'
+summary: 'We design soft robots that adapt their shape and motion to their surroundings, and flexible biomedical devices that conform to the body as it moves.'
 diagram_alt: 'A flexible device bends to follow the surface of tissue.'
 date: 2026-10-14
 weight: 40
@@ -18,9 +18,9 @@ tags:
 authors:
   - me
 ---
-**How can a device stay in contact with moving tissue while controlling the force it applies?** We study soft devices that bend and stretch with tissue. We explore how external magnetic fields can shape their motion to deliver mechanical stimulation to a target region.
+A soft gripper must adapt to objects of different shapes. A flexible biomedical device must stay in contact with the body as it moves. Both need to control contact forces while changing shape.
 
-We use [inverse design](/research/architected-materials/) to determine device geometry and magnetization. Drawing on [cyber-physical intelligence](/research/multifunctional-materials/), we study how the material’s natural compliance can work together with external control.
+We use [inverse design](/research/architected-materials/) to choose geometry and material distribution. Our work on [cyber-physical intelligence](/research/multifunctional-materials/) explores how material compliance, sensing, and control can help robots and devices adapt to changing contact conditions.
 
 ## What we work on
 
