@@ -7,7 +7,7 @@
 {{ if $profile }}
   {{/* If it's a personal site and the profile is owner, link home */}}
   {{/* Zhao Lab: prefix with the baseURL path for subpath deploys */}}
-  {{ $profile_url := printf "%s/authors/%s/" (strings.TrimRight "/" ((urls.Parse site.BaseURL).Path)) $profile.slug }}
+  {{ $profile_url := printf "authors/%s/" $profile.slug | relLangURL }}
   {{ if and (eq $site_type "Person") ($profile.is_owner) }}
     {{ $profile_url = site.BaseURL }}
   {{ end }}

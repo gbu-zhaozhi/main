@@ -14,11 +14,11 @@ sections:
       text: 'We develop inverse design frameworks for mechanics and multiphysics problems, connecting theory, computation, additive manufacturing, and experimental validation — toward intelligent materials and structures.'
       primary_action:
         text: 'Explore our research'
-        url: '/en/research/'
+        url: '/research/'
         style: 'solid'
       secondary_action:
         text: 'Join the lab'
-        url: '/en/openings/'
+        url: '/openings/'
         style: 'outline'
       media:
         type: 'image'
@@ -48,14 +48,9 @@ sections:
           <a class="hb-sp-link" href="mailto:zhaoz@gbu.edu.cn"><span class="hb-sp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></span><span class="hb-sp-label">E-mail</span></a>
           <a class="hb-sp-link" href="https://www.researchgate.net/profile/Zhi-Zhao-10" target="_blank" rel="noopener noreferrer"><span class="hb-sp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><text x="12" y="17" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Georgia,serif" fill="currentColor">RG</text></svg></span><span class="hb-sp-label">ResearchGate</span></a>
         </div>
-        <!-- QR images use a path relative to the page URL: the site is
-             deployed under the GitHub Pages subpath /main/, where absolute
-             /uploads/... would 404. The EN homepage lives at /main/en/, so
-             "../uploads/..." resolves to /main/uploads/...; it resolves to
-             /uploads/... under a root-level baseURL too (local preview). -->
         <div class="hb-sp-qrs">
-          <figure class="hb-sp-qr"><img src="../uploads/qr-xiaohongshu.png" alt="Xiaohongshu (RED) QR code" loading="lazy"><figcaption>RED</figcaption></figure>
-          <figure class="hb-sp-qr"><img src="../uploads/qr-douyin.png" alt="Douyin QR code" loading="lazy"><figcaption>Douyin</figcaption></figure>
+          <figure class="hb-sp-qr"><img src="uploads/qr-xiaohongshu.png" alt="Xiaohongshu (RED) QR code" loading="lazy"><figcaption>RED</figcaption></figure>
+          <figure class="hb-sp-qr"><img src="uploads/qr-douyin.png" alt="Douyin QR code" loading="lazy"><figcaption>Douyin</figcaption></figure>
         </div>
 
   - block: focus-areas
@@ -68,7 +63,7 @@ sections:
         - name: 'Architected Materials and Metamaterials'
           description: 'Materials and structures with programmable nonlinear responses, multistability, buckling, and tunable mechanical properties.'
           image: 'research/area-b.jpg'
-          url: '/en/research/architected-materials/'
+          url: '/research/architected-materials/'
           cta_text: 'Learn more'
           topics:
             - Metamaterials
@@ -78,7 +73,7 @@ sections:
         - name: 'Multifunctional Materials and Structures'
           description: 'Magneto-mechanical and magneto-electro-mechanical coupling, programmable actuation, sensing, and multifunctional mechanical systems.'
           image: 'research/area-c.jpg'
-          url: '/en/research/multifunctional-materials/'
+          url: '/research/multifunctional-materials/'
           cta_text: 'Learn more'
           topics:
             - Magneto-mechanics
@@ -88,7 +83,7 @@ sections:
         - name: 'Physical Intelligence and Advanced Applications'
           description: 'Intelligent structures, soft robotic systems, and biomedical devices that combine mechanical adaptability, actuation, and sensing.'
           image: 'research/area-d.jpg'
-          url: '/en/research/physical-intelligence/'
+          url: '/research/physical-intelligence/'
           cta_text: 'Learn more'
           topics:
             - Intelligent structures
@@ -124,7 +119,7 @@ sections:
       sort_ascending: true
       cta:
         text: 'Meet the team'
-        url: '/en/people/'
+        url: '/people/'
     design:
       max_columns: 3
 

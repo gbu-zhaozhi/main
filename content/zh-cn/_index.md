@@ -15,11 +15,11 @@ sections:
       text: '**智能材料与结构的设计优化。** 我们发展面向力学及多物理场问题的逆向设计框架，将理论计算、增材制造制备与实验表征紧密结合。'
       primary_action:
         text: '了解研究方向'
-        url: '/research/'
+        url: '/zh-cn/research/'
         style: 'solid'
       secondary_action:
         text: '加入课题组'
-        url: '/openings/'
+        url: '/zh-cn/openings/'
         style: 'outline'
       media:
         type: 'image'
@@ -49,12 +49,9 @@ sections:
           <a class="hb-sp-link" href="mailto:zhaoz@gbu.edu.cn"><span class="hb-sp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></span><span class="hb-sp-label">邮箱</span></a>
           <a class="hb-sp-link" href="https://www.researchgate.net/profile/Zhi-Zhao-10" target="_blank" rel="noopener noreferrer"><span class="hb-sp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><text x="12" y="17" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Georgia,serif" fill="currentColor">RG</text></svg></span><span class="hb-sp-label">ResearchGate</span></a>
         </div>
-        <!-- QR 图用相对路径：站点部署在 GitHub Pages 子路径 /main/ 下时，
-             绝对路径 /uploads/... 会 404；中文首页位于站点根（/main/），
-             相对路径 uploads/... 在本地根路径预览和子路径部署下均正确。 -->
         <div class="hb-sp-qrs">
-          <figure class="hb-sp-qr"><img src="uploads/qr-xiaohongshu.png" alt="小红书二维码" loading="lazy"><figcaption>小红书</figcaption></figure>
-          <figure class="hb-sp-qr"><img src="uploads/qr-douyin.png" alt="抖音二维码" loading="lazy"><figcaption>抖音</figcaption></figure>
+          <figure class="hb-sp-qr"><img src="../uploads/qr-xiaohongshu.png" alt="小红书二维码" loading="lazy"><figcaption>小红书</figcaption></figure>
+          <figure class="hb-sp-qr"><img src="../uploads/qr-douyin.png" alt="抖音二维码" loading="lazy"><figcaption>抖音</figcaption></figure>
         </div>
 
   - block: focus-areas
@@ -67,7 +64,7 @@ sections:
         - name: '构筑材料与力学超材料'
           description: '设计具有可编程非线性响应、多稳态、屈曲与可调力学性能的材料与结构。'
           image: 'research/area-b.jpg'
-          url: '/research/architected-materials/'
+          url: '/zh-cn/research/architected-materials/'
           cta_text: '了解更多'
           topics:
             - 力学超材料
@@ -77,7 +74,7 @@ sections:
         - name: '多功能材料与结构'
           description: '研究磁-力耦合与磁-电-力耦合、可编程驱动、传感与多功能力学系统。'
           image: 'research/area-c.jpg'
-          url: '/research/multifunctional-materials/'
+          url: '/zh-cn/research/multifunctional-materials/'
           cta_text: '了解更多'
           topics:
             - 磁-力耦合
@@ -87,7 +84,7 @@ sections:
         - name: '物理智能与先进应用'
           description: '探索融合力学适应性、驱动与传感的智能结构、软体机器人系统与生物医疗器件。'
           image: 'research/area-d.jpg'
-          url: '/research/physical-intelligence/'
+          url: '/zh-cn/research/physical-intelligence/'
           cta_text: '了解更多'
           topics:
             - 智能结构
@@ -123,7 +120,7 @@ sections:
       sort_ascending: true
       cta:
         text: '查看团队成员'
-        url: '/people/'
+        url: '/zh-cn/people/'
     design:
       max_columns: 3
 

@@ -1,6 +1,5 @@
 # Languages
-#   Simplified Chinese is the default language (served at the site root).
-#   English is served under /en/ and selectable via the header language switcher.
+#   English at the root, Simplified Chinese under /zh-cn/.
 #   Documentation: https://docs.hugoblox.com/reference/language/
 
 en:
@@ -8,14 +7,14 @@ en:
   contentDir: content/en
   title: Zhao Lab
   locale: en-us
-  weight: 2
+  weight: 1
 
 zh-cn:
   label: 中文
   contentDir: content/zh-cn
   title: Zhao Lab
   locale: zh-CN
-  weight: 1
+  weight: 2
   params:
     hugoblox:
       identity:

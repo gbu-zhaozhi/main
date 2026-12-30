@@ -1,4 +1,5 @@
 ---
+aliases: ["/en/education/"]
 title: 'Education'
 summary: 'Educational publications and teaching resources from Zhao Lab.'
 date: 2026-10-15

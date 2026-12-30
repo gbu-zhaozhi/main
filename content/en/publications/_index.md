@@ -1,4 +1,5 @@
 ---
+aliases: ["/en/publications/"]
 title: 'Publications'
 summary: 'Peer-reviewed journal articles from Zhao Lab, listed newest first.'
 date: 2026-10-14

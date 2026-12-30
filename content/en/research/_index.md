@@ -1,4 +1,5 @@
 ---
+aliases: ["/en/research/"]
 title: 'Research'
 summary: 'Design and Optimization of Intelligent Materials and Structures — three interconnected research directions.'
 date: 2026-10-14

@@ -1,4 +1,5 @@
 ---
+aliases: ["/en/talks/"]
 title: 'Invited Talks'
 summary: 'Invited seminars and conference talks by Zhi Zhao.'
 date: 2026-12-21

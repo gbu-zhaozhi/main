@@ -1,4 +1,5 @@
 ---
+aliases: ["/en/people/"]
 title: 'People'
 summary: 'Meet the principal investigator and members of Zhao Lab.'
 date: 2026-10-14

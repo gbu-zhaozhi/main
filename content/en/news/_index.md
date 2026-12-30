@@ -1,4 +1,5 @@
 ---
+aliases: ["/en/news/"]
 title: 'News'
 summary: 'Announcements and updates from Zhao Lab.'
 date: 2026-10-14

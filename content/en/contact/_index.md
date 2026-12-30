@@ -1,4 +1,5 @@
 ---
+aliases: ["/en/contact/"]
 title: 'Contact Information'
 summary: 'How to reach Zhao Lab at Great Bay University.'
 date: 2026-10-14

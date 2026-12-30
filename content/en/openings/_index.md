@@ -1,4 +1,5 @@
 ---
+aliases: ["/en/openings/"]
 title: 'Openings'
 summary: 'Zhao Lab welcomes students and researchers in engineering mechanics, electronic information, mechanical engineering, civil engineering, robotics, materials science, and computer science.'
 date: 2026-10-14
