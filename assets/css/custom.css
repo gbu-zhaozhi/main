@@ -954,7 +954,8 @@ html.dark .navbar-brand {
 .lab-updates > div { display:flex; align-items:center; justify-content:space-between; margin-bottom:.7rem; }
 .lab-updates h3 { font-size:1.45rem; }
 .lab-updates li { border-top:1px solid #dce5ef; padding:.6rem 0; }
-.lab-opportunities { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr)); gap:1rem; }
+.lab-opportunities { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+@media (max-width: 52rem) { .lab-opportunities { grid-template-columns:1fr; } }
 .lab-opportunities > div { display:flex; flex-direction:column; padding:1.35rem; background:#f2f6fb; border-radius:1rem; }
 #openings .lab-opportunities h3 { margin:0; font-size:1.3rem; }
 #openings .lab-opportunities p { font-size:1rem; line-height:1.65; margin:.6rem 0 1rem; }

@@ -1,6 +1,6 @@
 ---
-title: Notes
-summary: "关于力学、物理与计算的随笔。在复杂中寻找秩序，沿途成长。这里也记录了碳基生物与硅基智能体的对话。"
+title: 随笔
+summary: "关于力学、物理与计算的随笔。在复杂中寻找秩序，沿途成长。"
 type: landing
 sections:
   - block: notes

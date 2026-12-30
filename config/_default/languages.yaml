@@ -91,6 +91,6 @@ zh-cn:
         parent: join
         url: contact/
         weight: 20
-      - name: Notes
+      - name: 随笔
         url: notes/
         weight: 80

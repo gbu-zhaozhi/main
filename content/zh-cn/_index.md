@@ -13,7 +13,6 @@ sections:
       motto: 'Designing Matter, Enabling Intelligence.'
       subtitle_lines:
         - '万物趋于无序，设计赋予秩序。'
-        - '于物理与计算之间，塑物之形，启物之智。'
       primary_action:
         text: '了解研究方向'
         url: '/zh-cn/research/'
@@ -56,6 +55,7 @@ sections:
       text: |-
         <div class="lab-opportunities">
           <div><h3>招生招聘</h3><p>欢迎力学、机械、土木、机器人、材料、计算机等专业的同学和研究人员申请研究助理、硕博研究生及博士后岗位。</p><a href="openings/">查看招生信息 →</a></div>
+          <div><h3>学术合作</h3><p>欢迎高校和科研院所的同行与我们交流研究想法，共同开展跨学科研究、联合申请项目、培养学生。</p><a href="contact/">联系课题组 →</a></div>
           <div id="industry-opportunities"><h3>校企合作</h3><p>欢迎各行业企业与我们交流研发需求，共同开展技术攻关、产品设计、工艺改进、测试验证与人才培养。</p><a href="industry/">了解合作项目 →</a></div>
         </div>
         <p style="text-align:center;font-size:1rem">申请与合作咨询 · <a href="mailto:zhaoz@gbu.edu.cn">zhaoz@gbu.edu.cn</a></p>

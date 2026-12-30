@@ -56,6 +56,7 @@ sections:
       text: |-
         <div class="lab-opportunities">
           <div><h3>Openings</h3><p>We welcome applicants for graduate study, research assistant positions, and postdoctoral appointments across engineering, materials science, and computing.</p><a href="openings/">View openings →</a></div>
+          <div><h3>Academic Collaboration</h3><p>We welcome researchers interested in interdisciplinary projects, joint grant proposals and co-supervision of students.</p><a href="contact/">Contact the lab →</a></div>
           <div id="industry-opportunities"><h3>Industry Partnerships</h3><p>We welcome partners across industries to discuss research challenges, develop products, improve processes, test designs, and train students together.</p><a href="industry/">Explore partnerships →</a></div>
         </div>
         <p style="text-align:center;font-size:1rem">Applications and inquiries · <a href="mailto:zhaoz@gbu.edu.cn">zhaoz@gbu.edu.cn</a></p>

@@ -1,6 +1,6 @@
 ---
-title: 'Cyber-Physical Intelligence for Sensing and Adaptive Control'
-summary: 'We study how material mechanics and feedback control work together. In a soft gripper, flexible fingers conform to an object while a controller adjusts grip force using deformation signals.'
+title: 'Cyber-Physical Intelligence for Embedded Sensing and Adaptive Control'
+summary: 'We integrate sensors and embedded controllers into soft robots. In a soft gripper, the controller reads finger deformation in real time and adjusts the magnetic field to regulate grip force.'
 diagram_alt: 'A controller sends commands to a soft gripper and receives sensor feedback.'
 date: 2026-10-14
 weight: 30
@@ -24,7 +24,7 @@ In our work, **cyber-physical intelligence** describes how a system adapts throu
 Imagine a magnetic soft gripper that needs to hold a strawberry without bruising it.
 
 - **Physical response.** A magnetic field bends the fingers. On contact, the soft fingers conform to the fruit without the controller specifying every bend.
-- **Computation and feedback.** Sensors convert deformation into electrical signals. A controller uses those signals to estimate contact and adjusts the magnetic field to tighten or relax the grip. The resulting motion generates new feedback.
+- **Computation and feedback.** Sensors convert deformation into electrical signals. An embedded controller uses those signals to estimate contact and adjusts the magnetic field to tighten or relax the grip. The resulting motion generates new feedback.
 
 **The key design choice is how to share the task.** Finger geometry and stiffness influence both how the gripper conforms and what its sensors can detect. We study how to design the material architecture, magnetization pattern, and sensing mechanism together so that the body handles some of the adaptation directly.
 
