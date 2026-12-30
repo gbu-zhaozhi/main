@@ -1,6 +1,7 @@
 ---
-title: 'Physical Intelligence and Advanced Applications'
-summary: 'Intelligent structures, soft robotic systems, and biomedical devices that combine mechanical adaptability, actuation, and sensing.'
+title: 'Adaptive Biomedical Devices'
+summary: 'We design flexible devices that conform to moving tissue and study how magnetic fields can deliver controlled mechanical stimulation without wires.'
+diagram_alt: 'A flexible device bends to follow the surface of tissue.'
 date: 2026-10-14
 weight: 40
 show_date: false
@@ -17,11 +18,9 @@ tags:
 authors:
   - me
 ---
-Physical intelligence is the idea that part of a system’s “computation” can be carried by its structure: a body that deforms, adapts, and responds in ways that reduce what its controller must do. We study how far this idea can be pushed when the structure is designed rather than chosen.
+**How can a device stay in contact with moving tissue while controlling the force it applies?** We study soft devices that bend and stretch with tissue. We explore how external magnetic fields can shape their motion to deliver mechanical stimulation to a target region.
 
-This direction is where the other two meet. It uses the computational frameworks of topology optimization, the design space of [architected materials](/en/research/architected-materials/), and the coupled physics of [multifunctional materials](/en/research/multifunctional-materials/), and asks whether the resulting behaviour is useful in a real device.
-
-Applications are treated as one part of a broader research programme centred on mechanics and computational design, alongside advanced engineering structures and flexible electronics.
+We use [inverse design](/research/architected-materials/) to determine device geometry and magnetization. Drawing on [cyber-physical intelligence](/research/multifunctional-materials/), we study how the material’s natural compliance can work together with external control.
 
 ## What we work on
 

@@ -1,6 +1,7 @@
 ---
-title: 'Architected Materials and Metamaterials'
-summary: 'Materials and structures with programmable nonlinear responses, multistability, buckling, and tunable mechanical properties.'
+title: 'Inverse Design'
+summary: 'We start with a desired motion or mechanical response and work backwards to find the geometry and material distribution that produce it.'
+diagram_alt: 'A target force–displacement curve guides the design of a lattice.'
 date: 2026-10-14
 weight: 20
 show_date: false
@@ -18,7 +19,7 @@ tags:
 authors:
   - me
 ---
-Architected materials obtain their properties from geometry rather than from composition alone. We use this freedom to design materials whose mechanical response is **programmable**: prescribed in advance, and often strongly nonlinear.
+**How should a structure be built if it needs to bend easily at first and then stiffen?** In inverse design, we first specify a target force–displacement curve. We simulate how candidate structures respond and optimize their geometry and material distribution to match that curve.
 
 Two design concepts recur in our work. **Layered architectures** let a structure be assembled from simple constituents while exhibiting a response none of them has individually. **Graded porosity** gives a continuous handle on local stiffness, so that deformation can be distributed through a structure instead of concentrated.
 

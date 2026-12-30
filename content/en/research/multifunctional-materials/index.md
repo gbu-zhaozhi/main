@@ -1,6 +1,7 @@
 ---
-title: 'Multifunctional Materials and Structures'
-summary: 'Magneto-mechanical and magneto-electro-mechanical coupling, programmable actuation, sensing, and multifunctional mechanical systems.'
+title: 'Cyber-Physical Intelligence'
+summary: 'Algorithms and materials share a task. A soft gripper, for example, can conform to an object while a controller uses sensor feedback to adjust its grip.'
+diagram_alt: 'A controller sends commands to a soft gripper and receives sensor feedback.'
 date: 2026-10-14
 weight: 30
 show_date: false
@@ -18,9 +19,14 @@ tags:
 authors:
   - me
 ---
-A structure becomes multifunctional when the same material architecture that carries load also performs another task: actuating, sensing, or transducing energy. We study this mainly through **magneto-mechanical coupling**, which has the practical advantage of being actuated remotely and wirelessly.
+In our work, **cyber-physical intelligence** describes how a system adapts through both computation and the mechanics of its body. Algorithms adjust commands using sensor data, while the shape and stiffness of the material let it respond directly to its surroundings.
 
-Our focus is on making these coupled responses **designable**. Rather than accepting the coupling a given material happens to have, we optimize the architecture so that the coupling itself — magnetic actuation, mechanical deformation, and in some designs the electrical signal — follows a prescribed behaviour.
+Imagine a magnetic soft gripper that needs to hold the fruit without bruising it.
+
+- **Physical response.** A magnetic field bends the fingers. On contact, the soft fingers conform to the fruit without the controller specifying every bend.
+- **Computation and feedback.** Sensors convert deformation into electrical signals. A controller uses those signals to estimate contact and adjusts the magnetic field to tighten or relax the grip. The resulting motion generates new feedback.
+
+**The key design choice is how to share the task.** Finger geometry and stiffness influence both how the gripper conforms and what its sensors can detect. We study how to design the material architecture, magnetization pattern, and sensing mechanism together so that the body handles some of the adaptation directly.
 
 ## What we work on
 

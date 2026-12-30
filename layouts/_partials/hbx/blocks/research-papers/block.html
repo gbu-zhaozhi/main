@@ -9,9 +9,8 @@
     {{ $papers := after 1 . }}
     {{ with site.GetPage (printf "/research/%s" (index . 0)) }}
       <article>
-        {{ with resources.Get (printf "publication-thumbs/%s.jpg" (index $papers 0)) }}
-          <img loading="lazy" src="{{ .RelPermalink }}" alt="" width="{{ .Width }}" height="{{ .Height }}">
-        {{ end }}
+        {{ $diagram := resources.Get (printf "media/research/%s.svg" .File.ContentBaseName) }}
+        <img loading="lazy" src="{{ $diagram.RelPermalink }}" alt="{{ .Params.diagram_alt }}" width="180" height="132">
         <div>
           <h3><a href="{{ .RelPermalink }}">{{ .Title }} →</a></h3>
           <p>{{ .Summary | plainify }}</p>
