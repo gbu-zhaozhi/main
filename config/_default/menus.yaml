@@ -11,15 +11,20 @@ main:
   - name: People
     url: people/
     weight: 30
-  - name: Publications
-    url: publications/
+  - name: Research Outputs
+    identifier: outputs
     weight: 40
+  - name: Publications
+    parent: outputs
+    url: publications/
+    weight: 10
+  - name: Invited Talks
+    parent: outputs
+    url: talks/
+    weight: 20
   - name: Education
     url: education/
     weight: 45
-  - name: Invited Talks
-    url: talks/
-    weight: 47
   - name: News
     url: news/
     weight: 60

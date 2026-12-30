@@ -35,15 +35,20 @@ zh-cn:
       - name: 团队成员
         url: people/
         weight: 30
-      - name: 论文发表
-        url: publications/
+      - name: 科研成果
+        identifier: outputs
         weight: 40
+      - name: 论文发表
+        parent: outputs
+        url: publications/
+        weight: 10
+      - name: 邀请报告
+        parent: outputs
+        url: talks/
+        weight: 20
       - name: 教育教学
         url: education/
         weight: 45
-      - name: 邀请报告
-        url: talks/
-        weight: 47
       - name: 新闻动态
         url: news/
         weight: 60
