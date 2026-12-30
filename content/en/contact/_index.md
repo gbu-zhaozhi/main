@@ -47,4 +47,14 @@ sections:
         **ResearchGate:** [Zhi Zhao](https://www.researchgate.net/profile/Zhi-Zhao-10)
 
         For applications and research enquiries, please see the [Openings](/en/openings/) page first — it lists what to include in your message.
+
+  - block: markdown
+    id: social
+    content:
+      title: 'Follow the Lab'
+      text: |-
+        <div class="hb-sp-qrs">
+          <figure class="hb-sp-qr"><img src="../uploads/qr-xiaohongshu.png" alt="Xiaohongshu (RED) QR code" loading="lazy"><figcaption>RED</figcaption></figure>
+          <figure class="hb-sp-qr"><img src="../uploads/qr-douyin.png" alt="Douyin QR code" loading="lazy"><figcaption>Douyin</figcaption></figure>
+        </div>
 ---

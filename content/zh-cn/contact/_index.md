@@ -44,4 +44,14 @@ sections:
         **ResearchGate：** [Zhi Zhao](https://www.researchgate.net/profile/Zhi-Zhao-10)
 
         如为申请加入课题组或学术合作咨询，请先阅读[招生招聘](/openings/)页面，其中列出了邮件中建议包含的材料。
+
+  - block: markdown
+    id: social
+    content:
+      title: '关注我们'
+      text: |-
+        <div class="hb-sp-qrs">
+          <figure class="hb-sp-qr"><img src="../../uploads/qr-xiaohongshu.png" alt="小红书二维码" loading="lazy"><figcaption>小红书</figcaption></figure>
+          <figure class="hb-sp-qr"><img src="../../uploads/qr-douyin.png" alt="抖音二维码" loading="lazy"><figcaption>抖音</figcaption></figure>
+        </div>
 ---

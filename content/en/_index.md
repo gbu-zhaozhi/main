@@ -29,29 +29,19 @@ sections:
       size: 'default'
       alignment: 'center'
 
-  - block: markdown
+  - block: lab-intro
     id: welcome
     content:
-      title: 'Welcome to Zhao Lab'
-      text: |-
-        Zhao Lab is a research group in the **School of Advanced Engineering at Great Bay University**, led by **Assistant Professor Zhi Zhao**.
-
-        Our research centers on the **design and optimization of intelligent materials and structures**. We build inverse design frameworks that co-design geometry, material distribution, and external stimuli so that a structure delivers a targeted mechanical or multifunctional response — rather than only analysing a shape that has already been chosen.
-
-        We work across the full chain: **theoretical modelling → optimization algorithms → additive manufacturing → mechanical testing and experimental validation**. This “design–fabricate–validate” loop lets us take a computational design all the way to a physically realized structure and check it against measurement.
-
-        Our scientific identity is rooted in **mechanics and computational design**, and extends into advanced materials, coupled multiphysics, and physically intelligent structures.
-
-        <p class="hb-sp-intro">You can also find us on social media — scan the QR codes to follow the lab on <strong>RED (Xiaohongshu)</strong> and <strong>Douyin</strong>, or reach us via Google Scholar, e-mail, or ResearchGate.</p>
-        <div class="hb-sp-links">
-          <a class="hb-sp-link" href="https://scholar.google.com/citations?user=97AQtN4AAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><span class="hb-sp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></span><span class="hb-sp-label">Google Scholar</span></a>
-          <a class="hb-sp-link" href="mailto:zhaoz@gbu.edu.cn"><span class="hb-sp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></span><span class="hb-sp-label">E-mail</span></a>
-          <a class="hb-sp-link" href="https://www.researchgate.net/profile/Zhi-Zhao-10" target="_blank" rel="noopener noreferrer"><span class="hb-sp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><text x="12" y="17" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Georgia,serif" fill="currentColor">RG</text></svg></span><span class="hb-sp-label">ResearchGate</span></a>
-        </div>
-        <div class="hb-sp-qrs">
-          <figure class="hb-sp-qr"><img src="uploads/qr-xiaohongshu.png" alt="Xiaohongshu (RED) QR code" loading="lazy"><figcaption>RED</figcaption></figure>
-          <figure class="hb-sp-qr"><img src="uploads/qr-douyin.png" alt="Douyin QR code" loading="lazy"><figcaption>Douyin</figcaption></figure>
-        </div>
+      title: 'Zhi Zhao'
+      role: 'Assistant Professor · School of Advanced Engineering, Great Bay University'
+      intro: 'Zhao Lab designs intelligent materials and structures for soft robotics and biomedical devices. We combine computational mechanics, additive manufacturing, and experimental testing.'
+      news: 'Latest News'
+      all_news: 'All news'
+      history:
+        - ['2026–present', 'Assistant Professor, Great Bay University']
+        - ['2025–2026', 'Postdoctoral Researcher, University of Illinois Urbana-Champaign (UIUC)']
+        - ['2019–2025', 'PhD in Civil Engineering, UIUC']
+        - ['2012–2019', 'BS and MS in Civil Engineering, Tongji University']
 
   - block: focus-areas
     id: research
@@ -107,43 +97,16 @@ sections:
     design:
       view: citation
 
-  - block: team-showcase
-    id: people
-    content:
-      title: 'People'
-      subtitle: 'Principal Investigator'
-      text: 'Zhao Lab is led by Assistant Professor Zhi Zhao. Postdoctoral, PhD, Master’s and undergraduate researchers will join as the group grows — see [Openings](/en/openings/).'
-      user_groups:
-        - name: 'Principal Investigator'
-      sort_by: 'weight'
-      sort_ascending: true
-      cta:
-        text: 'Meet the team'
-        url: '/people/'
-    design:
-      max_columns: 3
-
   - block: markdown
     id: openings
     content:
-      title: 'Openings'
+      title: 'Join & Collaborate'
       text: |-
-        We welcome motivated students and researchers with backgrounds in **mechanics, mechanical engineering, civil engineering, robotics, materials science, and computer science**.
-
-        Members receive end-to-end research training across the full chain — theoretical modelling, optimization algorithms, scientific programming, advanced manufacturing and 3D printing, and mechanical testing with experimental validation.
-
-        Interested applicants are invited to contact **zhaoz@gbu.edu.cn** with a CV and a short statement of research interests.
-
-        [Read the full call →](/en/openings/)
-
-  - block: markdown
-    id: industry-opportunities
-    content:
-      title: 'Industry Collaboration Opportunities'
-      text: |-
-        We welcome industry partners working on lightweight structures, smart materials, and soft robotics. Send us a design or manufacturing challenge, the intended application, and any practical constraints. We can explore modeling, optimization, prototyping, and testing together.
-
-        [Explore industry projects](/industry/) · [Discuss a project with Zhi Zhao](mailto:zhaoz@gbu.edu.cn)
+        <div class="lab-opportunities">
+          <div><h3>Openings</h3><p>We welcome applicants for graduate study, research assistant positions, and postdoctoral appointments across engineering, materials science, and computing.</p><a href="openings/">View openings →</a></div>
+          <div id="industry-opportunities"><h3>Industry Partnerships</h3><p>We welcome partners across industries to discuss research challenges, develop products, improve processes, test designs, and train students together.</p><a href="industry/">Explore partnerships →</a></div>
+        </div>
+        <p style="text-align:center;font-size:1rem">Applications and inquiries · <a href="mailto:zhaoz@gbu.edu.cn">zhaoz@gbu.edu.cn</a></p>
 
   - block: markdown
     id: funding

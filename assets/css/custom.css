@@ -959,3 +959,33 @@ html.dark .navbar-brand {
   .pub-animation picture { width: 100% !important; aspect-ratio: 396/300 !important; }
   .pub-animation img { inset: 0 !important; width: 100% !important; }
 }
+
+/* Compact homepage profile, news and opportunities. */
+#welcome .lab-intro { max-width: 64rem; margin: auto; padding: 0 1.5rem; line-height: 1.65; }
+.lab-profile { display:grid; grid-template-columns: minmax(9rem, 23%) 1fr; align-items:center; gap:clamp(1.5rem,4vw,3.25rem); }
+.lab-portrait { display:block; width:100%; height:auto; border-radius:1rem; }
+.lab-profile h2,.lab-updates h3 { font-weight:700; line-height:1.2; }
+.lab-profile .lab-role { color:#18538b; font-weight:600; margin:.35rem 0 .8rem; }
+.lab-profile dl { margin:1rem 0; font-size:.95rem; }
+.lab-profile dl div,.lab-updates li { display:grid; grid-template-columns:7.4rem 1fr; gap:.5rem; padding:.16rem 0; }
+.lab-profile dt,.lab-updates time { color:#50647c; font-variant-numeric:tabular-nums; }
+.lab-links { display:flex; flex-wrap:wrap; gap:.35rem 1.25rem; font-size:.94rem; }
+.lab-intro a { color:#174e87; font-weight:550; }
+.lab-intro a:hover { text-decoration:underline; }
+.lab-updates { margin-top:2.3rem; scroll-margin-top:8rem; }
+.lab-updates > div { display:flex; align-items:center; justify-content:space-between; margin-bottom:.7rem; }
+.lab-updates h3 { font-size:1.45rem; }
+.lab-updates li { border-top:1px solid #dce5ef; padding:.6rem 0; }
+.lab-opportunities { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr)); gap:1rem; }
+.lab-opportunities > div { display:flex; flex-direction:column; padding:1.35rem; background:#f2f6fb; border-radius:1rem; }
+#openings .lab-opportunities h3 { margin:0; font-size:1.3rem; }
+#openings .lab-opportunities p { font-size:1rem; line-height:1.65; margin:.6rem 0 1rem; }
+#openings .lab-opportunities a { margin-top:auto; font-size:1rem; color:#174e87; }
+@media (max-width: 690px) {
+  .lab-profile { grid-template-columns:1fr; gap:1rem; }
+  .lab-portrait { width:8.5rem; margin:auto; }
+  .lab-profile h2,.lab-profile .lab-role { text-align:center; }
+  .lab-profile dl div { grid-template-columns:6.6rem 1fr; font-size:.9rem; }
+  .lab-updates li { grid-template-columns:1fr; gap:.1rem; }
+  .lab-updates time { font-size:.86rem; }
+}
