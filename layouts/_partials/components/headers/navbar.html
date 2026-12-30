@@ -280,6 +280,19 @@
     </div>
   </nav>
 </header>
+<script>
+  // Same-page section links do not reload the header on mobile.
+  document.getElementById('nav-menu')?.addEventListener('click', event => {
+    const link = event.target.closest('a[href*="#"]');
+    const toggle = document.getElementById('nav-toggle');
+    if (!link || !toggle?.checked || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    toggle.checked = false;
+    document.querySelectorAll('#nav-menu .nav-dropdown.active').forEach(item => {
+      item.classList.remove('active');
+      item.querySelector('[aria-expanded]')?.setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>
 
 {{ if $show_search }}
   {{- partial "components/search-modal.html" . -}}

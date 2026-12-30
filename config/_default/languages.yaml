@@ -30,7 +30,15 @@ zh-cn:
         url: /
         weight: 10
       - name: '研究与平台'
-        url: research/
+        identifier: research-menu
+        weight: 20
+      - name: '研究方向'
+        parent: research-menu
+        url: 'research/#research-intro'
+        weight: 10
+      - name: '实验设备与计算平台'
+        parent: research-menu
+        url: 'research/#facilities'
         weight: 20
       - name: 团队成员
         url: people/
@@ -50,9 +58,21 @@ zh-cn:
         parent: outputs
         url: industry/
         weight: 30
-      - name: '教学与科普'
-        url: education/
+      - name: '教育教学'
+        identifier: teaching-menu
         weight: 45
+      - name: '开源教学资源'
+        parent: teaching-menu
+        url: 'education/#educational-review'
+        weight: 10
+      - name: '本科课程'
+        parent: teaching-menu
+        url: 'education/#courses'
+        weight: 20
+      - name: '校园科普'
+        parent: teaching-menu
+        url: 'education/#dongguan-13'
+        weight: 30
       - name: 新闻动态
         url: news/
         weight: 60

@@ -6,7 +6,15 @@ main:
     url: /
     weight: 10
   - name: 'Research & Facilities'
-    url: research/
+    identifier: research-menu
+    weight: 20
+  - name: 'Research Areas'
+    parent: research-menu
+    url: 'research/#research-intro'
+    weight: 10
+  - name: 'Lab & Computing Facilities'
+    parent: research-menu
+    url: 'research/#facilities'
     weight: 20
   - name: People
     url: people/
@@ -27,8 +35,20 @@ main:
     url: industry/
     weight: 30
   - name: 'Teaching & Outreach'
-    url: education/
+    identifier: teaching-menu
     weight: 45
+  - name: 'Open Resources'
+    parent: teaching-menu
+    url: 'education/#educational-review'
+    weight: 10
+  - name: 'Courses'
+    parent: teaching-menu
+    url: 'education/#courses'
+    weight: 20
+  - name: 'Science Outreach'
+    parent: teaching-menu
+    url: 'education/#dongguan-13'
+    weight: 30
   - name: News
     url: news/
     weight: 60

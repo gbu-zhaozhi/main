@@ -8,7 +8,7 @@ sections:
   - block: markdown
     id: research-intro
     content:
-      title: '研究与平台'
+      title: '研究方向'
       text: |-
         Zhao Lab 的研究聚焦**智能材料与结构的设计优化**。
 

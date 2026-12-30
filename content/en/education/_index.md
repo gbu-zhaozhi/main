@@ -7,9 +7,26 @@ type: landing
 
 sections:
   - block: markdown
+    id: educational-review
+    content:
+      title: 'Open Resources'
+      text: |-
+        ### Teaching topology optimization with code
+
+        How can a fixed amount of material make a structure as stiff as possible? Our review collects teaching papers and publicly available code for structural and multidisciplinary optimization. Try changing the loads and supports to see how the design evolves.
+
+        [Explore Oded Amir’s MATLAB examples on GitHub ↗](https://github.com/odedamir/topopt-mgcg-matlab)
+
+        ![A comprehensive review of educational articles on structural and multidisciplinary optimization](educational-review.jpg)
+
+        **Chao Wang, Zhi Zhao, Ming Zhou, Ole Sigmund, and X. Shelly Zhang.** “A comprehensive review of educational articles on structural and multidisciplinary optimization.” *Structural and Multidisciplinary Optimization*, Vol. 64, pp. 2827–2880, 2021.
+
+        [Download PDF](/uploads/papers/smo-2021-review.pdf) · [DOI: 10.1007/s00158-021-03050-7](https://doi.org/10.1007/s00158-021-03050-7) · [Full publication record](/en/publications/smo-2021-review/)
+
+  - block: markdown
     id: courses
     content:
-      title: 'Courses / Teaching'
+      title: 'Courses'
       text: |-
         ### Embedded Systems
 
@@ -20,24 +37,9 @@ sections:
         How does a robot turn sensor readings into motion? Lectures cover microcontrollers, embedded C, communication interfaces, and real-time scheduling. In the lab, students read sensors, drive actuators, and build and debug a closed-loop control system.
 
   - block: markdown
-    id: educational-review
-    content:
-      title: 'Educational Scholarship'
-      text: |-
-        ### Teaching topology optimization with code
-
-        This review brings together educational papers and publicly available codes for structural and multidisciplinary optimization. Students can use the topology optimization examples to explore how loads, supports, and material limits shape a design.
-
-        ![A comprehensive review of educational articles on structural and multidisciplinary optimization](educational-review.jpg)
-
-        **Chao Wang, Zhi Zhao, Ming Zhou, Ole Sigmund, and X. Shelly Zhang.** “A comprehensive review of educational articles on structural and multidisciplinary optimization.” *Structural and Multidisciplinary Optimization*, Vol. 64, pp. 2827–2880, 2021.
-
-        [Download PDF](/uploads/papers/smo-2021-review.pdf) · [DOI: 10.1007/s00158-021-03050-7](https://doi.org/10.1007/s00158-021-03050-7) · [Full publication record](/en/publications/smo-2021-review/)
-
-  - block: markdown
     id: dongguan-13
     content:
-      title: 'Outreach & Mentoring'
+      title: 'Science Outreach'
       text: |-
         In interactive science lectures and admissions presentations on high school campuses, students explore how magnetic fields can move soft robots without wires. Demonstrations of bending and gripping lead into discussions of potential biomedical applications.
 

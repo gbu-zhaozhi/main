@@ -9,7 +9,7 @@ sections:
   - block: markdown
     id: research-intro
     content:
-      title: 'Research & Facilities'
+      title: 'Research Areas'
       text: |-
         Zhao Lab works on the **design and optimization of intelligent materials and structures**.
 
