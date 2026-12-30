@@ -13,8 +13,8 @@ sections:
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="workstation" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure class="facility-photo">
-              <a href="../../../media/facilities/workstation.webp"><img src="../../../media/facilities/workstation.webp" loading="lazy" alt="图形工作站"></a>
-              <figcaption>图形工作站</figcaption>
+              <a href="../../../media/facilities/workstation.webp?v=2"><img src="../../../media/facilities/workstation.webp?v=2" loading="lazy" alt="塔式工作站（示例）"></a>
+              <figcaption>塔式工作站（示例） · <a href="https://system76.com/desktops/thelio-mira">System76</a></figcaption>
             </figure>
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">高性能计算平台</h3>
             <p style="font-size:1rem;line-height:1.65;margin:0">面向材料、结构与机器人系统，开展大规模多物理场仿真、拓扑优化，以及大变形、接触和流固耦合分析。</p>
@@ -41,8 +41,8 @@ sections:
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="diw" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure class="facility-photo">
-              <a href="../../../media/facilities/diw.webp"><img src="../../../media/facilities/diw.webp" loading="lazy" alt="直写打印平台"></a>
-              <figcaption>直写打印平台</figcaption>
+              <a href="../../../media/facilities/diw.webp?v=2"><img src="../../../media/facilities/diw.webp?v=2" loading="lazy" alt="直写打印平台（系列示例）"></a>
+              <figcaption>直写打印平台（系列示例） · <a href="https://www.soongon.com/?c=product&amp;id=159&amp;tid=25">Soongon</a></figcaption>
             </figure>
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">直写式 4D 打印系统</h3>
             <p style="font-size:1rem;line-height:1.65;margin:0">制备具有复杂内部结构的材料和器件，研究材料组成、打印工艺与变形行为之间的关系。</p>
@@ -52,8 +52,8 @@ sections:
           </article>
           <article id="dual-nozzle" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure class="facility-photo">
-              <a href="../../../media/facilities/dual-nozzle.webp"><img src="../../../media/facilities/dual-nozzle.webp" loading="lazy" alt="拓竹 H2D"></a>
-              <figcaption>拓竹 H2D</figcaption>
+              <a href="../../../media/facilities/dual-nozzle.webp?v=2"><img src="../../../media/facilities/dual-nozzle.webp?v=2" loading="lazy" alt="H2D"></a>
+              <figcaption>H2D · <a href="https://us.store.bambulab.com/products/h2d">Bambu Lab</a></figcaption>
             </figure>
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">多材料 3D 打印机</h3>
             <p style="font-size:1rem;line-height:1.65;margin:0">用于快速制作原型、模具和实验工装，支持多材料结构设计与功能验证。</p>
@@ -66,8 +66,8 @@ sections:
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="coils" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure class="facility-photo">
-              <a href="../../../media/facilities/coils.webp"><img src="../../../media/facilities/coils.webp" loading="lazy" alt="线圈系统配套励磁功放"></a>
-              <figcaption>线圈系统配套励磁功放</figcaption>
+              <a href="../../../media/facilities/coils.webp?v=2"><img src="../../../media/facilities/coils.webp?v=2" loading="lazy" alt="MFG-1300 系列效果图"></a>
+              <figcaption>MFG-1300 系列效果图 · <a href="https://offer-product.oss-cn-beijing.aliyuncs.com/product/offer/attachment/2218700599358/file/subPdf_919774_404840_20241012-144833711.pdf">SeeweTek</a></figcaption>
             </figure>
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">三维亥姆霍兹线圈系统</h3>
             <p style="font-size:1rem;line-height:1.65;margin:0">产生方向和强度可调的三维磁场，用于材料磁响应表征、器件无线驱动和机器人运动控制。</p>
@@ -81,8 +81,8 @@ sections:
           </article>
           <article id="magnetizer" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure class="facility-photo">
-              <a href="../../../media/facilities/magnetizer.webp"><img src="../../../media/facilities/magnetizer.webp" loading="lazy" alt="脉冲充磁机"></a>
-              <figcaption>脉冲充磁机</figcaption>
+              <a href="../../../media/facilities/magnetizer.webp?v=2"><img src="../../../media/facilities/magnetizer.webp?v=2" loading="lazy" alt="脉冲充磁机（示例）"></a>
+              <figcaption>脉冲充磁机（示例） · <a href="https://www.magnet-physik.de/en/magnetizing-technology/magnetizer/">Magnet-Physik</a></figcaption>
             </figure>
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">脉冲充磁机</h3>
             <p style="font-size:1rem;line-height:1.65;margin:0">为磁性材料和器件充磁，研究磁化方向对材料响应与器件性能的影响。</p>
@@ -109,8 +109,8 @@ sections:
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="electronics" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure class="facility-photo">
-              <a href="../../../media/facilities/electronics.webp"><img src="../../../media/facilities/electronics.webp" loading="lazy" alt="防静电实验台"></a>
-              <figcaption>防静电实验台</figcaption>
+              <a href="../../../media/facilities/electronics.webp?v=2"><img src="../../../media/facilities/electronics.webp?v=2" loading="lazy" alt="直流稳压电源（示例）"></a>
+              <figcaption>直流稳压电源（示例） · <a href="https://www.rigolna.com/products/dc-power-loads/dp800/dp832a/">RIGOL</a></figcaption>
             </figure>
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">电子与嵌入式实验平台</h3>
             <p style="font-size:1rem;line-height:1.65;margin:0">支持传感与测量、控制电路开发、软硬件调试和机电系统验证。</p>

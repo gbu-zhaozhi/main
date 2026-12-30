@@ -899,22 +899,6 @@ html.dark .navbar-brand {
   }
 }
 
-/* Team portraits beside member biographies. */
-#team-structure figure:has(:is(img[src*="yuzhou-luo"], img[src*="yiyang-li"])) {
-  float: left;
-  width: clamp(3.5rem, 10vw, 5.5rem);
-  margin: 0 clamp(1rem, 3vw, 1.5rem) 1rem 0;
-}
-#team-structure :is(img[src*="yuzhou-luo"], img[src*="yiyang-li"]) {
-  width: 100%;
-  height: auto;
-  margin: 0;
-  border-radius: .65rem;
-}
-#team-structure figure:has(:is(img[src*="yuzhou-luo"], img[src*="yiyang-li"])) ~ h3 {
-  clear: both;
-}
-
 :is(#funding, #industry) .prose img.wanghe-logo {
   display: inline-block;
   width: 2.8em;
@@ -1011,5 +995,16 @@ html.dark .navbar-brand {
   #facilities article:only-child .facility-photo { grid-row:1/4; align-self:center; }
   #facilities article:only-child h3 { margin-top:0!important; }
 }
-#team-structure figure + p:empty { display:none; }
-#team-structure p:has(> strong:first-child) { display:flow-root; margin-top:0; }
+
+#team-structure .member-wrap { max-width:54rem; margin:auto; padding:0 1.5rem; }
+.member-wrap > h2 { text-align:center; margin-bottom:2rem; }
+.member-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem; margin:0 auto 3rem; }
+.member-grid article { overflow:hidden; border-radius:1rem; background:white; color:#111827; box-shadow:0 5px 18px #0f23451c; scroll-margin-top:7rem; }
+.member-grid img { width:100%; height:auto; aspect-ratio:1; object-fit:contain; background:#f3f4f6; display:block; }
+.member-grid article > div { padding:1.5rem; }
+#team-structure .member-grid h3 { font-size:1.3rem; font-weight:700; line-height:1.3; margin:0; }
+.member-grid p { margin:.45rem 0 0; line-height:1.55; font-size:1rem; color:#475569; }
+.member-grid .member-role { font-weight:600; color:#174e87; margin:.3rem 0 .9rem; }
+@media(max-width:690px) {
+  .member-grid { grid-template-columns:1fr; max-width:24rem; }
+}

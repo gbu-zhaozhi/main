@@ -1,0 +1,18 @@
+{{ $page := .wcPage }}
+<div class="member-wrap">
+  <h2>{{ .wcBlock.content.title }}</h2>
+  <div class="member-grid">
+    {{ range .wcBlock.content.members }}
+      {{ $photo := ($page.Resources.GetMatch .photo).Fit "600x600 webp q90" }}
+      <article id="{{ .anchor }}">
+        <img src="{{ $photo.RelPermalink }}" alt="{{ .name }}" width="{{ $photo.Width }}" height="{{ $photo.Height }}" loading="lazy">
+        <div>
+          <h3>{{ .name }}</h3>
+          <p class="member-role">{{ .role }}</p>
+          {{ range .education }}<p>{{ . }}</p>{{ end }}
+        </div>
+      </article>
+    {{ end }}
+  </div>
+  <div class="prose dark:prose-invert mx-auto">{{ $page.RenderString .wcBlock.content.text }}</div>
+</div>

@@ -19,35 +19,34 @@ sections:
     design:
       max_columns: 3
 
-  - block: markdown
+  - block: member-cards
     id: team-structure
     content:
       title: 'Team Structure'
+      members:
+        - name: 'Yiyang Li'
+          role: 'Research Assistant'
+          anchor: 'research-assistant'
+          photo: yiyang-li.jpg
+          education:
+            - "M.Sc. in Communications Engineering, Nanyang Technological University"
+            - "Joint undergraduate program: Electronic Information Science and Technology at Northwest University and Electronic Systems Engineering at the University of Essex"
+        - name: 'Yuzhou Luo'
+          role: 'Visiting Scholar'
+          anchor: 'visiting-scholar'
+          photo: yuzhou-luo.jpg
+          education:
+            - "Undergraduate student, Department of Electronic and Computer Engineering (ECE), The Hong Kong University of Science and Technology"
       text: |-
-        ### Research Assistant
-
-        ![Yiyang Li](yiyang-li.jpg)
-
-        **Yiyang Li**\
-        M.Sc. in Communications Engineering, Nanyang Technological University\
-        Joint undergraduate program: Electronic Information Science and Technology at Northwest University and Electronic Systems Engineering at the University of Essex
-
-        ### Visiting Scholar
-
-        ![Yuzhou Luo](yuzhou-luo.jpg)
-
-        **Yuzhou Luo**\
-        Undergraduate student, Department of Electronic and Computer Engineering (ECE), The Hong Kong University of Science and Technology
-
         ### Postdoctoral Researchers
 
-        *Openings available.* See [Openings](/en/openings/) for details.
+        *Openings available.* See [Openings](/openings/) for details.
 
         ### Ph.D. Students
 
-        *Openings available.* See [Openings](/en/openings/) for details.
+        *Openings available.* See [Openings](/openings/) for details.
 
         ### Master’s Students
 
-        *Openings available.* See [Openings](/en/openings/) for details.
+        *Openings available.* See [Openings](/openings/) for details.
 ---

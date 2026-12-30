@@ -18,26 +18,25 @@ sections:
     design:
       max_columns: 3
 
-  - block: markdown
+  - block: member-cards
     id: team-structure
     content:
       title: '团队结构'
+      members:
+        - name: '李沂阳'
+          role: '研究助理'
+          anchor: '研究助理'
+          photo: yiyang-li.jpg
+          education:
+            - "硕士：南洋理工大学，通信工程"
+            - "本科联合培养：西北大学，电子信息科学与技术；英国埃塞克斯大学，电子系统工程"
+        - name: '罗宇舟'
+          role: '访问学者'
+          anchor: '访问学者'
+          photo: yuzhou-luo.jpg
+          education:
+            - "香港科技大学电子及计算机工程学系（ECE），本科在读"
       text: |-
-        ### 研究助理
-
-        ![李沂阳](yiyang-li.jpg)
-
-        **李沂阳**\
-        硕士：南洋理工大学，通信工程\
-        本科联合培养：西北大学，电子信息科学与技术；英国埃塞克斯大学，电子系统工程
-
-        ### 访问学者
-
-        ![罗宇舟](yuzhou-luo.jpg)
-
-        **罗宇舟**\
-        香港科技大学电子及计算机工程学系（ECE），本科在读
-
         ### 博士后研究人员
 
         *招聘中。* 详见[招生招聘](/openings/)。

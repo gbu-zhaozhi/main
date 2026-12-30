@@ -13,8 +13,8 @@ sections:
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="workstation" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure class="facility-photo">
-              <a href="../../media/facilities/workstation.webp"><img src="../../media/facilities/workstation.webp" loading="lazy" alt="Graphics workstation"></a>
-              <figcaption>Graphics workstation</figcaption>
+              <a href="../../media/facilities/workstation.webp?v=2"><img src="../../media/facilities/workstation.webp?v=2" loading="lazy" alt="Tower workstation (example)"></a>
+              <figcaption>Tower workstation (example) · <a href="https://system76.com/desktops/thelio-mira">System76</a></figcaption>
             </figure>
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">High-Performance Computing</h3>
             <p style="font-size:1rem;line-height:1.65;margin:0">We model materials, structures, and robotic systems through large-scale multiphysics simulation and topology optimization, including problems involving large deformation, contact, and fluid–structure interaction.</p>
@@ -41,8 +41,8 @@ sections:
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="diw" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure class="facility-photo">
-              <a href="../../media/facilities/diw.webp"><img src="../../media/facilities/diw.webp" loading="lazy" alt="Direct ink writing platform"></a>
-              <figcaption>Direct ink writing platform</figcaption>
+              <a href="../../media/facilities/diw.webp?v=2"><img src="../../media/facilities/diw.webp?v=2" loading="lazy" alt="DIW platform (series example)"></a>
+              <figcaption>DIW platform (series example) · <a href="https://www.soongon.com/?c=product&amp;id=159&amp;tid=25">Soongon</a></figcaption>
             </figure>
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">Direct Ink Writing (DIW) 4D Printing</h3>
             <p style="font-size:1rem;line-height:1.65;margin:0">We print materials and devices with complex internal structures and study how composition and processing affect their shape and motion.</p>
@@ -52,8 +52,8 @@ sections:
           </article>
           <article id="dual-nozzle" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure class="facility-photo">
-              <a href="../../media/facilities/dual-nozzle.webp"><img src="../../media/facilities/dual-nozzle.webp" loading="lazy" alt="Bambu Lab H2D"></a>
-              <figcaption>Bambu Lab H2D</figcaption>
+              <a href="../../media/facilities/dual-nozzle.webp?v=2"><img src="../../media/facilities/dual-nozzle.webp?v=2" loading="lazy" alt="H2D"></a>
+              <figcaption>H2D · <a href="https://us.store.bambulab.com/products/h2d">Bambu Lab</a></figcaption>
             </figure>
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">Multi-Material 3D Printing</h3>
             <p style="font-size:1rem;line-height:1.65;margin:0">We fabricate prototypes, molds, and experimental fixtures to evaluate designs and test multi-material structures.</p>
@@ -66,8 +66,8 @@ sections:
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="coils" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure class="facility-photo">
-              <a href="../../media/facilities/coils.webp"><img src="../../media/facilities/coils.webp" loading="lazy" alt="Power amplifier for the coil system"></a>
-              <figcaption>Power amplifier for the coil system</figcaption>
+              <a href="../../media/facilities/coils.webp?v=2"><img src="../../media/facilities/coils.webp?v=2" loading="lazy" alt="MFG-1300 series rendering"></a>
+              <figcaption>MFG-1300 series rendering · <a href="https://offer-product.oss-cn-beijing.aliyuncs.com/product/offer/attachment/2218700599358/file/subPdf_919774_404840_20241012-144833711.pdf">SeeweTek</a></figcaption>
             </figure>
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">3D Helmholtz Coil System</h3>
             <p style="font-size:1rem;line-height:1.65;margin:0">We generate three-dimensional magnetic fields with adjustable strength and direction to characterize materials, actuate devices wirelessly, and control robot motion.</p>
@@ -81,8 +81,8 @@ sections:
           </article>
           <article id="magnetizer" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure class="facility-photo">
-              <a href="../../media/facilities/magnetizer.webp"><img src="../../media/facilities/magnetizer.webp" loading="lazy" alt="Impulse magnetizer"></a>
-              <figcaption>Impulse magnetizer</figcaption>
+              <a href="../../media/facilities/magnetizer.webp?v=2"><img src="../../media/facilities/magnetizer.webp?v=2" loading="lazy" alt="Impulse magnetizer (example)"></a>
+              <figcaption>Impulse magnetizer (example) · <a href="https://www.magnet-physik.de/en/magnetizing-technology/magnetizer/">Magnet-Physik</a></figcaption>
             </figure>
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">Impulse Magnetizer</h3>
             <p style="font-size:1rem;line-height:1.65;margin:0">We magnetize materials and devices and study how magnetization direction affects their response and performance.</p>
@@ -109,8 +109,8 @@ sections:
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem;align-items:start">
           <article id="electronics" style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
             <figure class="facility-photo">
-              <a href="../../media/facilities/electronics.webp"><img src="../../media/facilities/electronics.webp" loading="lazy" alt="ESD workbench"></a>
-              <figcaption>ESD workbench</figcaption>
+              <a href="../../media/facilities/electronics.webp?v=2"><img src="../../media/facilities/electronics.webp?v=2" loading="lazy" alt="DC power supply (example)"></a>
+              <figcaption>DC power supply (example) · <a href="https://www.rigolna.com/products/dc-power-loads/dp800/dp832a/">RIGOL</a></figcaption>
             </figure>
             <h3 style="font-size:1.2rem;line-height:1.35;margin:1rem 0 .45rem;overflow-wrap:anywhere">Electronics & Embedded Systems Bench</h3>
             <p style="font-size:1rem;line-height:1.65;margin:0">We develop sensing and control circuits, debug hardware and software, and test integrated electromechanical systems.</p>
