@@ -26,6 +26,8 @@ sections:
       text: |-
         ### Research Assistant
 
+        ![Yiyang Li](yiyang-li.jpg)
+
         **Yiyang Li**\
         M.Sc. in Communications Engineering, Nanyang Technological University\
         Joint undergraduate program: Electronic Information Science and Technology at Northwest University and Electronic Systems Engineering at the University of Essex
