@@ -43,13 +43,13 @@ zh-cn:
       - name: 团队成员
         url: people/
         weight: 15
-      - name: 科研成果
+      - name: 交流与合作
         identifier: outputs
         weight: 40
       - name: 论文发表
-        parent: outputs
+        parent: research-menu
         url: publications/
-        weight: 10
+        weight: 15
       - name: 邀请报告
         parent: outputs
         url: talks/

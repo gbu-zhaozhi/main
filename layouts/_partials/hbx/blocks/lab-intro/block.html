@@ -1,15 +1,16 @@
 {{ $c := .wcBlock.content }}
 {{ $zh := eq site.Language.Lang "zh-cn" }}
 <div class="lab-intro">
+  <h2>{{ if $zh }}课题组简介{{ else }}About Zhao Lab{{ end }}</h2>
+  <p class="lab-overview">{{ $c.intro }}</p>
   <div class="lab-profile">
     {{ with resources.Get "media/authors/me.jpg" }}
-      {{ $portrait := .Fit "520x728 webp q90" }}
+      {{ $portrait := .Fill "320x390 Top webp q90" }}
       <img class="lab-portrait" src="{{ $portrait.RelPermalink }}" alt="{{ $c.title }}" width="{{ $portrait.Width }}" height="{{ $portrait.Height }}" loading="lazy">
     {{ end }}
     <div>
-      <h2>{{ $c.title }}</h2>
+      <h3>{{ $c.title }} · {{ if $zh }}课题组负责人{{ else }}Principal Investigator{{ end }}</h3>
       <p class="lab-role">{{ $c.role }}</p>
-      <p>{{ $c.intro }}</p>
       <dl>{{ range $c.history }}
         <div><dt>{{ index . 0 }}</dt><dd>{{ index . 1 }}</dd></div>
       {{ end }}</dl>
@@ -23,7 +24,7 @@
   {{ with site.GetPage "/news" }}
     <div id="latest-news" class="lab-updates">
       <div><h3>{{ $c.news }}</h3><a href="{{ .RelPermalink }}">{{ $c.all_news }} →</a></div>
-      <ul>{{ range first 3 .RegularPages.ByDate.Reverse }}
+      <ul>{{ range first 5 .RegularPages.ByDate.Reverse }}
         <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
       {{ end }}</ul>
     </div>

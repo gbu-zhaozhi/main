@@ -962,9 +962,9 @@ html.dark .navbar-brand {
 
 /* Compact homepage profile, news and opportunities. */
 #welcome .lab-intro { max-width: 64rem; margin: auto; padding: 0 1.5rem; line-height: 1.65; }
-.lab-profile { display:grid; grid-template-columns: minmax(9rem, 23%) 1fr; align-items:center; gap:clamp(1.5rem,4vw,3.25rem); }
+.lab-profile { display:grid; grid-template-columns: 8rem 1fr; align-items:center; gap:clamp(1.5rem,4vw,3.25rem); }
 .lab-portrait { display:block; width:100%; height:auto; border-radius:1rem; }
-.lab-profile h2,.lab-updates h3 { font-weight:700; line-height:1.2; }
+.lab-profile h3,.lab-updates h3 { font-weight:700; line-height:1.2; }
 .lab-profile .lab-role { color:#18538b; font-weight:600; margin:.35rem 0 .8rem; }
 .lab-profile dl { margin:1rem 0; font-size:.95rem; }
 .lab-profile dl div,.lab-updates li { display:grid; grid-template-columns:7.4rem 1fr; gap:.5rem; padding:.16rem 0; }
@@ -983,9 +983,27 @@ html.dark .navbar-brand {
 #openings .lab-opportunities a { margin-top:auto; font-size:1rem; color:#174e87; }
 @media (max-width: 690px) {
   .lab-profile { grid-template-columns:1fr; gap:1rem; }
-  .lab-portrait { width:8.5rem; margin:auto; }
-  .lab-profile h2,.lab-profile .lab-role { text-align:center; }
+  .lab-portrait { width:6rem; margin:auto; }
+  .lab-profile h3,.lab-profile .lab-role { text-align:center; }
   .lab-profile dl div { grid-template-columns:6.6rem 1fr; font-size:.9rem; }
   .lab-updates li { grid-template-columns:1fr; gap:.1rem; }
   .lab-updates time { font-size:.86rem; }
+}
+
+#welcome .lab-overview { margin:.85rem 0 1.6rem; font-size:1.09rem; }
+#welcome .lab-profile h3 { font-size:1.25rem; margin:0; }
+#welcome .lab-profile dl { margin:.5rem 0; }
+.area-papers { max-width:64rem; padding:0 1.5rem; margin:auto; scroll-margin-top:6rem; }
+.area-papers article { display:grid; grid-template-columns:10rem 1fr; gap:2rem; align-items:center; padding:1.5rem 0; border-bottom:1px solid #dce5ef; }
+.area-papers article img { width:100%; height:auto; max-height:10rem; object-fit:contain; }
+.area-papers article h3 { font-size:1.25rem; font-weight:650; }
+.area-papers article p { margin:.45rem 0; line-height:1.6; }
+.area-papers ul { list-style:disc; padding-left:1.15rem; color:#50647c; font-size:.94rem; }
+.area-papers li { margin-top:.45rem; }
+.area-papers a { color:#174e87; }
+.area-papers a:hover { text-decoration:underline; }
+.area-papers > a { display:inline-block; margin-top:1rem; font-weight:600; }
+@media (max-width:690px) {
+  .area-papers article { grid-template-columns:1fr; gap:.8rem; }
+  .area-papers article img { max-height:7rem; }
 }

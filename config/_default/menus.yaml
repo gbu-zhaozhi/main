@@ -19,13 +19,13 @@ main:
   - name: People
     url: people/
     weight: 15
-  - name: Research Outputs
+  - name: Talks & Partnerships
     identifier: outputs
     weight: 40
   - name: Publications
-    parent: outputs
+    parent: research-menu
     url: publications/
-    weight: 10
+    weight: 15
   - name: Invited Talks
     parent: outputs
     url: talks/

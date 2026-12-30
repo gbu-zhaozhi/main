@@ -20,15 +20,8 @@ sections:
 
         The three directions below are interconnected: the architected materials of (A) provide the design space, the coupled physics of (B) adds actuation and sensing, and the application studies of (C) test whether physically intelligent behaviour can be realized and controlled in practice.
 
-  - block: content-collection
+  - block: research-papers
     id: research-areas
     content:
-      count: 10
-      filters:
-        folders:
-          - research
-      sort_by: 'Weight'
-      sort_ascending: true
-    design:
-      view: card
+      title: 'Selected Publications'
 ---

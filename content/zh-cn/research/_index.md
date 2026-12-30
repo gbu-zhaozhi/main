@@ -19,15 +19,8 @@ sections:
 
         下述三个方向相互关联：（A）构筑材料与力学超材料提供设计空间，（B）多功能材料与结构引入驱动与传感，（C）物理智能与先进应用检验这些物理智能行为能否被真正实现与控制。
 
-  - block: content-collection
+  - block: research-papers
     id: research-areas
     content:
-      count: 10
-      filters:
-        folders:
-          - research
-      sort_by: 'Weight'
-      sort_ascending: true
-    design:
-      view: card
+      title: '代表性论文'
 ---

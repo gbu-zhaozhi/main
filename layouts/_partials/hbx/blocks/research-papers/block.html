@@ -1,0 +1,30 @@
+{{ $areas := slice
+  (slice "architected-materials" "materials-horizons-2026" "science-advances-2025")
+  (slice "multifunctional-materials" "advanced-functional-materials-2026" "mechanics-of-materials-2024")
+  (slice "physical-intelligence" "advanced-science-2024" "cmame-2023")
+}}
+<div class="area-papers" id="publications">
+  <h2>{{ .wcBlock.content.title }}</h2>
+  {{ range $areas }}
+    {{ $papers := after 1 . }}
+    {{ with site.GetPage (printf "/research/%s" (index . 0)) }}
+      <article>
+        {{ with resources.Get (printf "publication-thumbs/%s.jpg" (index $papers 0)) }}
+          <img loading="lazy" src="{{ .RelPermalink }}" alt="" width="{{ .Width }}" height="{{ .Height }}">
+        {{ end }}
+        <div>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }} →</a></h3>
+          <p>{{ .Summary | plainify }}</p>
+          <ul>
+            {{ range $papers }}
+              {{ with site.GetPage (printf "/publications/%s" .) }}
+                <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> · <em>{{ .Params.publication.name }}</em> ({{ .Date.Format "2006" }})</li>
+              {{ end }}
+            {{ end }}
+          </ul>
+        </div>
+      </article>
+    {{ end }}
+  {{ end }}
+  {{ with site.GetPage "/publications" }}<a href="{{ .RelPermalink }}">{{ if eq site.Language.Lang "zh-cn" }}全部论文{{ else }}All publications{{ end }} →</a>{{ end }}
+</div>

@@ -38,64 +38,14 @@ sections:
       news: 'Latest News'
       all_news: 'All news'
       history:
-        - ['2026–present', 'Assistant Professor, Great Bay University']
         - ['2025–2026', 'Postdoctoral Researcher, University of Illinois Urbana-Champaign (UIUC)']
         - ['2019–2025', 'PhD in Civil Engineering, UIUC']
         - ['2012–2019', 'BS and MS in Civil Engineering, Tongji University']
 
-  - block: focus-areas
+  - block: research-papers
     id: research
     content:
-      title: 'Research Areas'
-      subtitle: 'Three interconnected directions'
-      text: 'Each direction has a dedicated page with an overview, representative approaches, and related publications.'
-      items:
-        - name: 'Architected Materials and Metamaterials'
-          description: 'Materials and structures with programmable nonlinear responses, multistability, buckling, and tunable mechanical properties.'
-          image: 'research/area-b.jpg'
-          url: '/research/architected-materials/'
-          cta_text: 'Learn more'
-          topics:
-            - Metamaterials
-            - Multistability
-            - Buckling
-            - Programmable response
-        - name: 'Multifunctional Materials and Structures'
-          description: 'Magneto-mechanical and magneto-electro-mechanical coupling, programmable actuation, sensing, and multifunctional mechanical systems.'
-          image: 'research/area-c.jpg'
-          url: '/research/multifunctional-materials/'
-          cta_text: 'Learn more'
-          topics:
-            - Magneto-mechanics
-            - Mechano-electric coupling
-            - Actuation
-            - Sensing
-        - name: 'Physical Intelligence and Advanced Applications'
-          description: 'Intelligent structures, soft robotic systems, and biomedical devices that combine mechanical adaptability, actuation, and sensing.'
-          image: 'research/area-d.jpg'
-          url: '/research/physical-intelligence/'
-          cta_text: 'Learn more'
-          topics:
-            - Intelligent structures
-            - Soft robotics
-            - Biomedical devices
-    design:
-      layout: 'cards'
-
-  - block: content-collection
-    id: publications
-    content:
-      title: 'Featured Publications'
-      text: 'Selected papers from the group. See the [Publications](/en/publications/) page for the complete list.'
-      count: 4
-      filters:
-        folders:
-          - publications
-        featured_only: true
-      sort_by: 'Date'
-      sort_ascending: false
-    design:
-      view: citation
+      title: 'Research Areas & Selected Publications'
 
   - block: markdown
     id: openings
