@@ -7,6 +7,18 @@
      own divider inside the journal-strip block, and Contact/Education keep
      their blocks visually adjacent.
 */}}
+{{/* Keep old section bookmarks working after splitting a landing page. */}}
+{{ with .Params.legacy_sections }}
+<script>
+  (() => {
+    const pages = {{ . }};
+    const section = location.hash.slice(1);
+    if (Object.prototype.hasOwnProperty.call(pages, section)) {
+      location.replace(new URL(pages[section], location.href).pathname + location.search);
+    }
+  })();
+</script>
+{{ end }}
 {{/* Use unified sections source */}}
 {{- $sections := partial "hbx/sections.html" . -}}
 {{- $show_dividers := or $.IsHome (eq $.Section "research") (eq $.Section "contact") -}}

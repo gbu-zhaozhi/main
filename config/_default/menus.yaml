@@ -10,15 +10,15 @@ main:
     weight: 20
   - name: 'Research Areas'
     parent: research-menu
-    url: 'research/#research-intro'
+    url: 'research/'
     weight: 10
   - name: 'Lab & Computing Facilities'
     parent: research-menu
-    url: 'research/#facilities'
+    url: 'research/facilities/'
     weight: 20
   - name: People
     url: people/
-    weight: 30
+    weight: 15
   - name: Research Outputs
     identifier: outputs
     weight: 40
@@ -39,15 +39,15 @@ main:
     weight: 45
   - name: 'Open Resources'
     parent: teaching-menu
-    url: 'education/#educational-review'
+    url: 'education/'
     weight: 10
   - name: 'Courses'
     parent: teaching-menu
-    url: 'education/#courses'
+    url: 'education/courses/'
     weight: 20
   - name: 'Science Outreach'
     parent: teaching-menu
-    url: 'education/#dongguan-13'
+    url: 'education/outreach/'
     weight: 30
   - name: News
     url: news/
