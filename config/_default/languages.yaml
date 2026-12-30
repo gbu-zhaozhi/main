@@ -69,7 +69,7 @@ zh-cn:
         parent: teaching-menu
         url: 'education/courses/'
         weight: 20
-      - name: '校园科普'
+      - name: '本科招生与科普'
         parent: teaching-menu
         url: 'education/outreach/'
         weight: 30

@@ -1,19 +1,19 @@
 ---
-title: 'Science Outreach'
-summary: 'Interactive science lectures, admissions presentations, and student mentoring.'
+title: 'Undergraduate Admissions & Science Outreach'
+summary: 'Great Bay University undergraduate admissions for 2027 in Sanming and Longyan, Fujian, and science talks for high school students.'
 type: landing
 
 sections:
   - block: markdown
     id: dongguan-13
     content:
-      title: 'Science Outreach'
+      title: 'Undergraduate Admissions & Science Outreach'
       text: |-
-        In interactive science lectures and admissions presentations on high school campuses, students explore how magnetic fields can move soft robots without wires. Demonstrations of bending and gripping lead into discussions of potential biomedical applications.
+        Zhi Zhao is responsible for Great Bay University’s **2027 undergraduate admissions in Sanming and Longyan, Fujian Province**. High school students and families in both cities are welcome to ask about majors, courses, and how to apply.
 
-        We welcome undergraduate and graduate students, including students pursuing a joint PhD. [Explore opportunities to join the lab](/openings/)
+        **Admissions inquiries** · [zhaoz@gbu.edu.cn](mailto:zhaoz@gbu.edu.cn)
 
-        ### Shape-Shifting Magnetic Soft Robots: From Computer Design to Future Medical Applications
+        ### Science Talk · Shape-Shifting Magnetic Soft Robots: From Computer Design to Future Medical Applications
 
         **24 December 2026 · Dongguan No. 13 High School · Speaker: Zhi Zhao**
 

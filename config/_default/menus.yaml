@@ -45,7 +45,7 @@ main:
     parent: teaching-menu
     url: 'education/courses/'
     weight: 20
-  - name: 'Science Outreach'
+  - name: 'Admissions & Outreach'
     parent: teaching-menu
     url: 'education/outreach/'
     weight: 30
