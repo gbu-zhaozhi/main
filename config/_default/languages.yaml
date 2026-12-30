@@ -29,7 +29,7 @@ zh-cn:
       - name: 首页
         url: /
         weight: 10
-      - name: 研究方向
+      - name: '研究与平台'
         url: research/
         weight: 20
       - name: 团队成员

@@ -1,6 +1,6 @@
 ---
 aliases: ["/en/research/"]
-title: 'Research'
+title: 'Research & Facilities'
 summary: 'Design and Optimization of Intelligent Materials and Structures — three interconnected research directions.'
 date: 2026-10-14
 type: landing
@@ -9,7 +9,7 @@ sections:
   - block: markdown
     id: research-intro
     content:
-      title: 'Research'
+      title: 'Research & Facilities'
       text: |-
         Zhao Lab works on the **design and optimization of intelligent materials and structures**.
 
@@ -32,7 +32,7 @@ sections:
   - block: markdown
     id: facilities
     content:
-      title: 'Facilities & Lab Equipment'
+      title: 'Experimental & Computational Facilities'
       text: |-
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.25rem">
           <article style="min-width:0;border:1px solid #d6e1ed;border-radius:1rem;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 3px 12px #1538580a">
