@@ -1038,3 +1038,43 @@ html.dark .navbar-brand {
 #pi .pi-honors p { display:grid; grid-template-columns:3rem 1fr; line-height:1.5; margin:.5rem 0; }
 #pi .pi-honors time, #pi .pi-honors summary { color:#174e87; font-weight:600; }
 #pi .pi-honors summary { cursor:pointer; margin-top:.75rem; }
+/* Keep the PI biography beside the portrait on wider screens. */
+@media (min-width: 720px) {
+  #pi .grid > .group { flex-basis:55rem; max-width:55rem; }
+  #pi .grid > .group > div {
+    display:grid; grid-template-columns:35% minmax(0,1fr); align-items:center;
+    padding:1.6rem; gap:2rem;
+  }
+  #pi .grid .aspect-square { aspect-ratio:429/600; border-radius:.75rem; align-self:start; }
+  #pi .grid .aspect-square img { object-fit:contain; }
+  #pi .grid .p-6 { text-align:left; padding:0; }
+  #pi .grid .p-6 h3 { font-size:1.55rem; }
+  #pi .grid .p-6 .flex { justify-content:flex-start; }
+}
+
+/* Only the three event covers use host branding. Keep the original poster in the article. */
+#news-list a.block:is([href$="/2026-12-gbu-science/"],[href$="/2026-10-ningbo/"],[href$="/2026-12-dongguan-13/"]) {
+  position:absolute; inset:0; display:grid; place-items:center;
+}
+#news-list a.block:is([href$="/2026-12-gbu-science/"],[href$="/2026-10-ningbo/"],[href$="/2026-12-dongguan-13/"]) img { opacity:0; }
+#news-list a.block[href$="/2026-12-gbu-science/"] {
+  background:url("../media/gbu-sciences.png") center/72% auto no-repeat,linear-gradient(130deg,#f3f6ff,white 55%,#e1edff);
+}
+#news-list a.block[href$="/2026-10-ningbo/"] {
+  background:url("../media/ningbo-university.png") 15% center/36% auto no-repeat,
+             url("../media/cstam.png") 96% center/46% auto no-repeat,
+             linear-gradient(130deg,#eef9f8,white 55%,#e0f3f2);
+}
+#news-list a.block[href$="/2026-10-ningbo/"]::after {
+  content:""; position:absolute; left:50%; height:26%; border-left:1px solid #b9ced3;
+}
+#news-list a.block[href$="/2026-12-dongguan-13/"] {
+  background:linear-gradient(100deg,#1a4b84,#537fb4);
+}
+#news-list a.block[href$="/2026-12-dongguan-13/"]::before {
+  content:""; width:100%; height:34%;
+  background:url("../news/2026-12-dongguan-13/featured.jpg") -7% 1% / 158% auto no-repeat;
+  mask-image:linear-gradient(transparent,black 27%,black 74%,transparent),
+             linear-gradient(90deg,transparent 4%,black 8%,black 92%,transparent 97%);
+  mask-composite:intersect;
+}
