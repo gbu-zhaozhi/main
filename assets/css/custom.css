@@ -954,3 +954,8 @@ html.dark .navbar-brand {
   scale: 1;
   transform: none;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .pub-animation picture { width: 100% !important; aspect-ratio: 396/300 !important; }
+  .pub-animation img { inset: 0 !important; width: 100% !important; }
+}

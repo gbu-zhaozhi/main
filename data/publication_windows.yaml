@@ -1,0 +1,9 @@
+# Visible GIF panel in percent of original frame [left, top, width, height].
+# The additive manufacturing video changes layout, so show the complete frame.
+advanced-functional-materials-2026: [7, 15, 40, 71]
+advanced-science-2024: [5, 22, 26, 34]
+cmame-2023: [42.9, 18, 22.4, 68]
+journal-of-applied-mechanics-2023: [7, 9, 70, 77]
+materials-horizons-2026: [46, 12, 34, 78]
+npj-computational-materials-2023: [51, 11, 48, 87]
+science-advances-2025: [56, 10, 43, 89]

@@ -22,11 +22,17 @@
 {{ $thumb := partial "functions/get_featured_image.html" $item }}
 {{/* Both languages use the same single-result thumbnail, independently of the full paper figure. */}}
 {{ $schematic := false }}
+{{ $animation := false }}
+{{ $window := slice 0 0 100 100 }}
 {{ if and (reflect.IsMap .page) (eq .page.id "publications-list") }}
   {{ $slug := path.Base (strings.TrimRight "/" $item.File.Dir) }}
   {{ with resources.Get (printf "publication-thumbs/%s.jpg" $slug) }}
     {{ $thumb = . }}
     {{ $schematic = eq $slug "wind-structures-2020" }}
+    {{ with resources.Get (printf "publication-thumbs/%s.gif" $slug) }}
+      {{ $animation = . }}
+      {{ with index hugo.Data.publication_windows $slug }}{{ $window = . }}{{ end }}
+    {{ end }}
   {{ end }}
 {{ end }}
 
@@ -34,12 +40,24 @@
 
   {{ with $thumb }}
   <a class="hb-pub-thumb" href="{{ $title_href }}"{{ if $title_is_pdf }} target="_blank" rel="noopener" download{{ end }}>
-    {{/* GIF: skip processing to preserve animation frames */}}
+    {{ if $animation }}
+      {{ $x := float (index $window 0) }}{{ $y := float (index $window 1) }}
+      {{ $w := float (index $window 2) }}{{ $h := float (index $window 3) }}
+      {{ $ratio := div (mul $animation.Width $w) (mul $animation.Height $h) }}
+      {{ $width := math.Min 100.0 (mul 75.0 $ratio) }}
+      <span class="pub-animation" style="display:grid;place-items:center;aspect-ratio:396/300;background:white;border:1px solid #e5e7eb;border-radius:.375rem;overflow:hidden">
+        <picture style="display:block;position:relative;overflow:hidden;width:{{ $width }}%;aspect-ratio:{{ $ratio }}">
+          <source media="(prefers-reduced-motion: reduce)" srcset="{{ .RelPermalink }}">
+          <img src="{{ $animation.RelPermalink }}" alt="{{ $item.Title }}" loading="lazy" decoding="async" style="position:absolute;max-width:none;width:{{ div 10000.0 $w }}%;height:auto;left:-{{ div (mul $x 100) $w }}%;top:-{{ div (mul $y 100) $h }}%;border:0;box-shadow:none;border-radius:0">
+        </picture>
+      </span>
+    {{ else }}
     {{ if and (reflect.IsImageResourceProcessable .) (ne .MediaType.SubType "gif") }}
       {{ $t := .Fit "360x300" }}
       <img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="{{ $item.Title }}" loading="lazy" decoding="async">
     {{ else }}
       <img src="{{ .RelPermalink }}" alt="{{ $item.Title }}" loading="lazy" decoding="async">
+    {{ end }}
     {{ end }}
     {{ if $schematic }}<span style="display:block;text-align:center;font-size:.75rem;color:#526276">{{ if eq site.Language.Lang "zh-cn" }}示意图{{ else }}Schematic{{ end }}</span>{{ end }}
   </a>
