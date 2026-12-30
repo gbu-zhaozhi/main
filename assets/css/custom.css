@@ -920,3 +920,19 @@ html.dark .navbar-brand {
   font-size: clamp(1.15rem, 3vw, 1.6rem);
   font-weight: 600;
 }
+
+/* Keep the portrait beside the visiting scholar's short biography. */
+#team-structure figure:has(img[src*="yuzhou-luo"]) {
+  float: left;
+  width: clamp(3.5rem, 10vw, 5.5rem);
+  margin: 0 clamp(1rem, 3vw, 1.5rem) 1rem 0;
+}
+#team-structure img[src*="yuzhou-luo"] {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: .65rem;
+}
+#team-structure figure:has(img[src*="yuzhou-luo"]) ~ h3 {
+  clear: both;
+}

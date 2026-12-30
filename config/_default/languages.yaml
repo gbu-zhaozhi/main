@@ -42,12 +42,20 @@ zh-cn:
       - name: 教育教学
         url: education/
         weight: 45
-      - name: 招生招聘
-        url: openings/
-        weight: 50
+      - name: 邀请报告
+        url: talks/
+        weight: 47
       - name: 新闻动态
         url: news/
         weight: 60
-      - name: 联系信息
-        url: contact/
+      - name: 加入我们
+        identifier: join
         weight: 70
+      - name: 招生招聘
+        parent: join
+        url: openings/
+        weight: 10
+      - name: 联系信息
+        parent: join
+        url: contact/
+        weight: 20

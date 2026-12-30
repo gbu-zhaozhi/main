@@ -17,12 +17,20 @@ main:
   - name: Education
     url: education/
     weight: 45
-  - name: Openings
-    url: openings/
-    weight: 50
+  - name: Invited Talks
+    url: talks/
+    weight: 47
   - name: News
     url: news/
     weight: 60
-  - name: Contact
-    url: contact/
+  - name: Join Us
+    identifier: join
     weight: 70
+  - name: Openings
+    parent: join
+    url: openings/
+    weight: 10
+  - name: Contact
+    parent: join
+    url: contact/
+    weight: 20

@@ -31,6 +31,8 @@ sections:
 
         ### Visiting Scholar
 
+        ![Yuzhou Luo](yuzhou-luo.jpg)
+
         **Yuzhou Luo**\
         Undergraduate student, Department of Electronic and Computer Engineering (ECE), The Hong Kong University of Science and Technology
 

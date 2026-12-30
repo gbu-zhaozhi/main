@@ -1,6 +1,6 @@
 ---
 title: 'Openings'
-summary: 'Zhao Lab welcomes students and researchers in engineering mechanics, electronic information, mechanical engineering, civil engineering, robotics, applied physics, computer science, and aerospace engineering.'
+summary: 'Zhao Lab welcomes students and researchers in engineering mechanics, electronic information, mechanical engineering, civil engineering, robotics, materials science, and computer science.'
 date: 2026-10-14
 type: landing
 
@@ -21,9 +21,8 @@ sections:
         - Mechanical Engineering
         - Civil Engineering
         - Robotics
-        - Applied Physics
+        - Materials Science
         - Computer Science
-        - Aerospace Engineering
 
         ### What the work is like
 

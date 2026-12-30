@@ -133,7 +133,7 @@ sections:
     content:
       title: 'Openings'
       text: |-
-        We welcome motivated students and researchers with backgrounds in **mechanics, mechanical engineering, civil engineering, robotics, applied physics, computer science, and aerospace engineering**.
+        We welcome motivated students and researchers with backgrounds in **mechanics, mechanical engineering, civil engineering, robotics, materials science, and computer science**.
 
         Members receive end-to-end research training across the full chain — theoretical modelling, optimization algorithms, scientific programming, advanced manufacturing and 3D printing, and mechanical testing with experimental validation.
 
