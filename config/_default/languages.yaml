@@ -46,6 +46,10 @@ zh-cn:
         parent: outputs
         url: talks/
         weight: 20
+      - name: 校企合作
+        parent: outputs
+        url: industry/
+        weight: 30
       - name: 教育教学
         url: education/
         weight: 45

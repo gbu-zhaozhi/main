@@ -136,4 +136,11 @@ sections:
         欢迎热爱科研、有扎实力学及编程基础、动手能力强的同学邮件联系：**zhaoz@gbu.edu.cn**。
 
         [查看完整招生信息 →](/openings/)
+
+  - block: markdown
+    id: funding
+    content:
+      title: '基金支持'
+      text: |-
+        衷心感谢**大湾区大学**和**东莞市望核科技有限公司**对赵志课题组科研工作的资助与支持。
 ---

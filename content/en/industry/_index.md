@@ -1,0 +1,23 @@
+---
+title: 'Industry Partnerships'
+summary: 'Zhao Lab works with industry partners on structural optimization of machinery and lightweight design of freight elevators.'
+type: landing
+
+sections:
+  - block: markdown
+    id: industry
+    content:
+      title: 'Industry Partnerships'
+      text: |-
+        ### Wanghe (东莞市望核科技有限公司)
+
+        **Structural optimization of machinery**
+
+        We work with Wanghe to model how key machine components carry loads. We use parametric modeling and topology optimization to refine component shapes and dimensions while accounting for load capacity, assembly, and manufacturing constraints.
+
+        ### IFE Elevators
+
+        **Lightweight design of heavy-duty freight elevators**
+
+        We study how freight elevator cars carry full and uneven loads, including during starts and stops. Our goal is to reduce the weight of the car while maintaining load capacity and safety by refining the frame, main beams, and connections.
+---

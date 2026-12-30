@@ -135,4 +135,11 @@ sections:
         Interested applicants are invited to contact **zhaoz@gbu.edu.cn** with a CV and a short statement of research interests.
 
         [Read the full call →](/en/openings/)
+
+  - block: markdown
+    id: funding
+    content:
+      title: 'Funding'
+      text: |-
+        We gratefully acknowledge **Great Bay University** and **Wanghe (东莞市望核科技有限公司)** for their financial support of our research.
 ---
