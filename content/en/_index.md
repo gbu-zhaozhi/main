@@ -34,7 +34,7 @@ sections:
     content:
       title: 'Zhi Zhao'
       role: 'Assistant Professor · School of Advanced Engineering, Great Bay University'
-      intro: 'Zhao Lab designs intelligent materials and structures for soft robotics and biomedical devices. We combine computational mechanics, additive manufacturing, and experimental testing.'
+      intro: 'Zhao Lab designs intelligent materials and structures for soft robotics and biomedical devices. We combine computational mechanics, additive manufacturing, and experimental testing. We work closely with industry partners to solve engineering challenges in product design, manufacturing, and testing.'
       news: 'Latest News'
       all_news: 'All news'
       history:
