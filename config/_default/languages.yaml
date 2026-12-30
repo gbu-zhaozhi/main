@@ -50,7 +50,7 @@ zh-cn:
         parent: outputs
         url: industry/
         weight: 30
-      - name: 教育教学
+      - name: '教学与科普'
         url: education/
         weight: 45
       - name: 新闻动态

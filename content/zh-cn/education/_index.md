@@ -1,15 +1,47 @@
 ---
-title: '教育教学'
-summary: 'Zhao Lab 教育教学相关成果与资源。'
+title: '教学与科普'
+summary: '嵌入式系统课程、拓扑优化教学资源、中学校园科普与学生指导。'
 date: 2026-10-15
 type: landing
 
 sections:
   - block: markdown
+    id: courses
+    content:
+      title: '课程教学'
+      text: |-
+        ### 嵌入式系统
+
+        **大湾区大学 · 机器人工程专业本科生 · 全英文授课**
+
+        **共 72 学时**，其中理论课 24 学时，实验课 48 学时。
+
+        理论课围绕机器人如何感知环境、处理信号和控制动作，介绍微控制器、嵌入式 C 编程、通信接口与实时调度。实验课从传感器采集与电机驱动入手，逐步完成闭环控制系统的搭建与调试。
+
+  - block: markdown
+    id: educational-review
+    content:
+      title: '教学研究'
+      text: |-
+        ### 拓扑优化教学代码与学习资源
+
+        这篇综述汇集了结构与多学科优化领域的教学论文和公开代码。学习拓扑优化时，读者可以从文中的示例程序入手，观察载荷、支撑条件和材料用量如何影响最终结构。
+
+        ![结构与多学科优化教育教学论文综述](educational-review.jpg)
+
+        **Chao Wang, Zhi Zhao, Ming Zhou, Ole Sigmund, and X. Shelly Zhang.** “A comprehensive review of educational articles on structural and multidisciplinary optimization.” *Structural and Multidisciplinary Optimization*, Vol. 64, pp. 2827–2880, 2021.
+
+        [下载 PDF](/uploads/papers/smo-2021-review.pdf) · [DOI: 10.1007/s00158-021-03050-7](https://doi.org/10.1007/s00158-021-03050-7) · [完整收录信息](/publications/smo-2021-review/)
+
+  - block: markdown
     id: dongguan-13
     content:
-      title: '科普讲座'
+      title: '科普与学生指导'
       text: |-
+        我们走进中学校园，通过互动科普讲座和招生宣讲，向高中生介绍无线磁控软体机器人。学生通过实验视频观察磁场如何让柔性材料弯曲、抓取物体，并讨论这类机器人在生物医学中的潜在应用。
+
+        欢迎本科生、硕士生、博士生和联合培养博士生参与课题组研究。[了解招生与指导机会](/openings/)
+
         ### 会“变形”的磁控软体机器人：从计算机设计到未来医疗
 
         **2026 年 12 月 24 日 · 东莞市第十三高级中学 · 主讲人：赵志**
@@ -19,32 +51,4 @@ sections:
         ![东莞十三中越己讲堂第二十七期讲座海报](dongguan-13.jpg)
 
         [查看海报原图](https://gbu-zhaozhi.github.io/main/news/2026-12-dongguan-13/featured.jpg)
-
-  - block: markdown
-    id: educational-review
-    content:
-      title: '结构优化教育类文章的综述'
-      text: |-
-        ![结构与多学科优化教育教学论文综述](educational-review.jpg)
-
-        **Chao Wang, Zhi Zhao, Ming Zhou, Ole Sigmund, and X. Shelly Zhang.** “A comprehensive review of educational articles on structural and multidisciplinary optimization.” *Structural and Multidisciplinary Optimization*, Vol. 64, pp. 2827–2880, 2021.
-
-        该综述为赵志在伊利诺伊大学厄巴纳-香槟分校（UIUC）攻读博士期间，与 X. Shelly Zhang 教授课题组及合作者共同完成，系统梳理了结构与多学科优化领域的教育教学论文，并汇总了可用于优化课程教学的公开代码与教学资源。
-
-        [下载 PDF](/uploads/papers/smo-2021-review.pdf) · [DOI: 10.1007/s00158-021-03050-7](https://doi.org/10.1007/s00158-021-03050-7) · [完整收录信息](/publications/smo-2021-review/)
-
-  - block: markdown
-    id: courses
-    content:
-      title: '主讲课程'
-      text: |-
-        ### 嵌入式系统
-
-        本课程面向智能材料与结构方向的高年级本科生与研究生，围绕“感知—计算—驱动”闭环，讲授嵌入式系统的基本原理与开发方法，并结合课题组科研场景开展项目实践。主要内容包括：
-
-        - **嵌入式硬件基础**：微控制器（STM32、ESP32 等）体系结构、最小系统设计，GPIO、定时器、ADC/DAC、PWM 等常用外设
-        - **嵌入式编程**：C 语言进阶、中断与 DMA、串口/I2C/SPI/CAN 通信协议
-        - **实时操作系统**：任务调度、FreeRTOS 基础与多任务程序设计
-        - **传感与驱动**：传感器信号采集与滤波、执行器驱动与闭环控制
-        - **综合项目实践**：面向智能材料与结构（如传感—驱动一体化装置）的嵌入式系统设计与调试
 ---
