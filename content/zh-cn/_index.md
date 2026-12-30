@@ -138,9 +138,22 @@ sections:
         [查看完整招生信息 →](/openings/)
 
   - block: markdown
+    id: industry-opportunities
+    content:
+      title: '校企合作机会'
+      text: |-
+        欢迎企业与我们共同研究轻量化结构、智能材料和软体机器人。如果您有具体的设计或制造难题，欢迎来信介绍应用场景、技术需求和约束条件。我们可以共同讨论建模仿真、结构优化、样机制备与实验验证方案。
+
+        [查看合作项目](/industry/) · [联系赵志洽谈合作](mailto:zhaoz@gbu.edu.cn)
+
+  - block: markdown
     id: funding
     content:
       title: '基金支持'
       text: |-
-        衷心感谢**大湾区大学**和<strong><img class="wanghe-logo" src="../uploads/wanghe-logo.png" width="233" height="231" alt="" loading="lazy">东莞市望核科技有限公司</strong>对赵志课题组科研工作的资助与支持。
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1.25rem;text-align:center">
+        <figure style="margin:0;padding:1.25rem;border:1px solid #dbe4ee;border-radius:1rem;background:white"><img src="../uploads/gbu-logo.png" alt="大湾区大学" style="width:100%;max-width:19rem;height:6rem;object-fit:contain;margin:0 auto" loading="lazy"><figcaption style="margin:.75rem 0 0;color:#244464;font-size:1rem"><strong>科研资助</strong></figcaption></figure>
+        <figure style="margin:0;padding:1.25rem;border:1px solid #dbe4ee;border-radius:1rem;background:white"><img src="../uploads/wanghe-logo.png" alt="东莞市望核科技有限公司" style="width:100%;max-width:19rem;height:6rem;object-fit:contain;margin:0 auto" loading="lazy"><figcaption style="margin:.75rem 0 0;color:#244464;font-size:1rem"><strong>校企合作资助</strong></figcaption></figure>
+        </div>
+        <p style="text-align:center">衷心感谢大湾区大学和东莞市望核科技有限公司对课题组的支持。</p>
 ---

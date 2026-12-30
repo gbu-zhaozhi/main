@@ -15,7 +15,7 @@ sections:
 
         We work with Wanghe to model how key machine components carry loads. We use parametric modeling and topology optimization to refine component shapes and dimensions while accounting for load capacity, assembly, and manufacturing constraints.
 
-        ### IFE Elevators
+        ### <img src="../uploads/ife-logo.png" alt="" style="display:inline-block;width:min(9rem,100%);height:auto;margin:0 .7rem 0 0;vertical-align:middle" loading="lazy">IFE Elevators
 
         **Lightweight design of heavy-duty freight elevators**
 

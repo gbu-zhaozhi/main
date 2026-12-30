@@ -15,7 +15,7 @@ sections:
 
         课题组与望核科技合作，利用参数化建模和拓扑优化，分析机械装备关键部件的受力情况，在满足承载、安装和加工要求的前提下，改进部件形状和尺寸。
 
-        ### 快意电梯股份有限公司
+        ### <img src="../../uploads/ife-logo.png" alt="" style="display:inline-block;width:min(9rem,100%);height:auto;margin:0 .7rem 0 0;vertical-align:middle" loading="lazy">快意电梯股份有限公司
 
         **重载货梯轻量化设计**
 

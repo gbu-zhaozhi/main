@@ -137,9 +137,22 @@ sections:
         [Read the full call →](/en/openings/)
 
   - block: markdown
+    id: industry-opportunities
+    content:
+      title: 'Industry Collaboration Opportunities'
+      text: |-
+        We welcome industry partners working on lightweight structures, smart materials, and soft robotics. Send us a design or manufacturing challenge, the intended application, and any practical constraints. We can explore modeling, optimization, prototyping, and testing together.
+
+        [Explore industry projects](/industry/) · [Discuss a project with Zhi Zhao](mailto:zhaoz@gbu.edu.cn)
+
+  - block: markdown
     id: funding
     content:
       title: 'Funding'
       text: |-
-        We gratefully acknowledge **Great Bay University** and **<img class="wanghe-logo" src="uploads/wanghe-logo.png" width="233" height="231" alt="" loading="lazy">Wanghe (东莞市望核科技有限公司)** for their financial support of our research.
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1.25rem;text-align:center">
+        <figure style="margin:0;padding:1.25rem;border:1px solid #dbe4ee;border-radius:1rem;background:white"><img src="uploads/gbu-logo.png" alt="Great Bay University" style="width:100%;max-width:19rem;height:6rem;object-fit:contain;margin:0 auto" loading="lazy"><figcaption style="margin:.75rem 0 0;color:#244464;font-size:1rem"><strong>Research Funding</strong></figcaption></figure>
+        <figure style="margin:0;padding:1.25rem;border:1px solid #dbe4ee;border-radius:1rem;background:white"><img src="uploads/wanghe-logo.png" alt="Wanghe" style="width:100%;max-width:19rem;height:6rem;object-fit:contain;margin:0 auto" loading="lazy"><figcaption style="margin:.75rem 0 0;color:#244464;font-size:1rem"><strong>Industry Partnership Funding</strong></figcaption></figure>
+        </div>
+        <p style="text-align:center">We thank Great Bay University and Wanghe for supporting our research.</p>
 ---
