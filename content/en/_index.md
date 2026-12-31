@@ -51,12 +51,15 @@ sections:
       examples:
         architected-materials:
           caption: Layered metamaterial · Black = test, red = simulation
+          application: A layered cushion could deform in stages to absorb impact and limit the peak force transmitted to fragile equipment.
           summary: We start with the way a structure should carry loads, deform or absorb energy. We use mechanics and topology optimization to find shapes, material layouts and internal architectures that deliver that response, from metamaterials to lightweight components.
         multifunctional-materials:
           caption: The LED flashes blue as the structure snaps.
+          application: A magnetic switch could detect when a protective cover closes and trigger a status light without mechanical contact.
           summary: We study how materials, sensors and embedded controllers work together. By designing the physical structure and feedback algorithms together, we explore how machines can sense changes in their surroundings and adjust their motion or force.
         physical-intelligence:
           caption: Wireless mechanical stimulation of tissue
+          application: By controlling how far and in which direction tissue stretches, researchers can compare different patterns of mechanical stimulation in tissue repair studies.
           summary: We develop soft robots and biomedical devices that adapt to contact with objects and living tissues. Our work spans flexible materials, wireless actuation and sensing for tasks such as delicate grasping, assistive motion and tissue stimulation.
 
   - block: markdown

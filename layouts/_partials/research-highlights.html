@@ -11,6 +11,7 @@
   {{ $url := .RelPermalink }}
   {{ range .Params.links }}{{ if eq .type "doi" }}{{ $url = .url }}{{ end }}{{ end }}
   <figure>
+    {{ if eq $.clip "stimulation" }}{{ partial "tissue-example.html" $zh }}{{ end }}
     <a class="motion-frame" href="{{ $url }}" target="_blank" rel="noopener" aria-label="{{ .Title }}">
       <video muted loop playsinline preload="none" width="560" height="328" poster="{{ printf "%s.webp" $path | relURL }}" src="{{ printf "%s.mp4" $path | relURL }}" aria-hidden="true"></video>
       <span class="frame-key">{{ range $labels }}<span>{{ . }}</span>{{ end }}</span>

@@ -1,6 +1,6 @@
 <aside class="tissue-example">
   <strong>{{ if . }}为什么要刺激组织？{{ else }}Why stimulate tissue?{{ end }}</strong>
-  <p>{{ if . }}拉伸等机械刺激能影响细胞行为。为了研究组织修复，我们先在离体组织上验证能否精确控制拉伸的方向和幅度。{{ else }}Mechanical forces can influence cell behavior. As a step toward studying tissue repair, we tested how precisely we could control the direction and amount of stretch in isolated tissue.{{ end }}</p>
+  <p>{{ if . }}受控拉伸有助于研究细胞如何响应机械力。{{ else }}Controlled stretching lets us study how cells respond to force.{{ end }}</p>
   <div class="tissue-steps">
     <div>
       <svg viewBox="0 0 80 46" aria-hidden="true">
@@ -8,7 +8,7 @@
         <path d="M26 5v11" stroke="#d05e58" stroke-width="10"/>
         <path d="M32 7q8-7 16 0M32 12q8-7 16 0M33 17q7-6 14 0" fill="none" stroke="#138681" stroke-width="1.6"/>
       </svg>
-      {{ if . }}外加磁场{{ else }}Magnetic field{{ end }}
+      {{ if . }}外加磁场{{ else }}Field{{ end }}
     </div>
     <div>
       <svg viewBox="0 0 80 46" aria-hidden="true" fill="none">
@@ -16,7 +16,7 @@
         <path d="M12 23Q18 9 40 12T68 23Q62 37 40 34T12 23Z" stroke="#174e87" stroke-width="6"/>
         <path d="M12 23Q18 9 40 12M68 23Q62 37 40 34" stroke="#d05e58" stroke-width="6"/>
       </svg>
-      {{ if . }}软机器人变形{{ else }}Robot deforms{{ end }}
+      {{ if . }}机器人变形{{ else }}Soft robot{{ end }}
     </div>
     <div>
       <svg viewBox="0 0 80 46" aria-hidden="true">
@@ -24,7 +24,7 @@
         <g fill="#cc716c"><ellipse cx="29" cy="18" rx="9" ry="3"/><ellipse cx="51" cy="18" rx="9" ry="3"/><ellipse cx="40" cy="28" rx="10" ry="3"/></g>
         <path d="M19 23H2l6-6m-6 6 6 6m53-6h17l-6-6m6 6-6 6" fill="none" stroke="#174e87" stroke-width="2.5"/>
       </svg>
-      {{ if . }}组织受控拉伸{{ else }}Tissue stretches{{ end }}
+      {{ if . }}组织拉伸{{ else }}Stretch{{ end }}
     </div>
   </div>
 </aside>
