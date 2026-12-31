@@ -11,7 +11,7 @@
         {{ if .origin }}<p class="notes-origin"><em lang="en">{{ .origin }}</em><br><em lang="zh-CN">{{ .source }}</em></p>{{ end }}
         {{ .text | markdownify }}
         {{ with .song }}
-          <a class="notes-song" href="{{ .url }}" target="_blank" rel="noopener noreferrer">在 QQ 音乐收听 {{ .name }} ↗</a>
+          <a class="notes-song" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ if eq site.Language.Lang "en" }}Listen on QQ Music · {{ else }}在 QQ 音乐收听 {{ end }}{{ .name }} ↗</a>
         {{ end }}
       </article>
     </details>
