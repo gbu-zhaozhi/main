@@ -93,4 +93,4 @@ zh-cn:
         weight: 20
       - name: 随笔
         url: notes/
-        weight: 80
+        weight: 65

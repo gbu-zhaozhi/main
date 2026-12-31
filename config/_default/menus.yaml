@@ -69,4 +69,4 @@ main:
     weight: 20
   - name: Notes
     url: notes/
-    weight: 80
+    weight: 65
