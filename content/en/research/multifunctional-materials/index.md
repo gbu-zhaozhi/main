@@ -1,6 +1,6 @@
 ---
 title: 'Cyber-Physical Intelligence for Embedded Sensing and Adaptive Control'
-summary: 'We integrate sensors and embedded controllers into soft robots. In a soft gripper, the controller reads finger deformation in real time and adjusts the magnetic field to regulate grip force.'
+summary: 'Intelligence emerges from mechanics. We combine the physical intelligence of materials and structures with embedded sensing and feedback control. In a soft gripper, compliant fingers naturally conform to an object while the controller uses sensor feedback to adjust grip force.'
 diagram_alt: 'A controller sends commands to a soft gripper and receives sensor feedback.'
 date: 2026-10-14
 weight: 30
@@ -19,7 +19,7 @@ tags:
 authors:
   - me
 ---
-In our work, **cyber-physical intelligence** describes how a system adapts through both computation and the mechanics of its body. Algorithms adjust commands using sensor data, while the shape and stiffness of the material let it respond directly to its surroundings.
+**Intelligence emerges from mechanics.** A structure can adapt directly to its surroundings through its geometry, stiffness and deformation. We call this ability **physical intelligence**. We study how it works together with embedded sensing and feedback control to produce **cyber-physical intelligence**.
 
 Imagine a magnetic soft gripper that needs to hold a strawberry without bruising it.
 

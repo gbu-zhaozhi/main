@@ -51,15 +51,15 @@ sections:
       examples:
         architected-materials:
           caption: Layered metamaterial · Black = test, red = simulation
-          application: Layered packaging could absorb impacts in stages to protect precision instruments.
+          work: We used inverse design to combine layers into a metamaterial with a prescribed nonlinear stress–strain response.
           summary: We study how materials and structures deform, buckle and transfer energy under mechanical loads and magnetic fields. We combine nonlinear mechanics, multiphysics simulation and topology optimization to design material layouts and geometries for a target response.
         multifunctional-materials:
-          caption: The LED flashes blue as the structure snaps.
-          application: A contactless magnetic switch could signal when a machine guard closes.
-          summary: We study how materials, sensors and embedded controllers work together. By designing the physical structure and feedback algorithms together, we explore how machines can sense changes in their surroundings and adjust their motion or force.
+          caption: Battery-free LED powered by a magnetic electret
+          work: A magnetic field triggers snap-through in a hard-magnetic soft electret. The resulting current passes through a rectifier and lights an LED without a battery.
+          summary: Intelligence emerges from mechanics. We combine the physical intelligence of materials and structures with embedded sensing and feedback control. In a soft gripper, compliant fingers naturally conform to an object while the controller uses sensor feedback to adjust grip force.
         physical-intelligence:
           caption: Wireless mechanical stimulation of tissue
-          application: Wireless magnetic mechanotherapy uses a magnetic field to control how a soft device stretches or compresses tissue.
+          work: For wireless magnetic mechanotherapy, we used an external magnetic field to control how a soft robot stretches and compresses isolated tissue.
           summary: We develop soft robots and biomedical devices that adapt to contact with objects and living tissues. Our work spans flexible materials, wireless actuation and sensing for tasks such as delicate grasping, assistive motion and tissue stimulation.
 
   - block: markdown

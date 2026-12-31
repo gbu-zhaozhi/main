@@ -3,7 +3,7 @@
 {{ $zh := eq site.Language.Lang "zh-cn" }}
 {{ $labels := dict
   "layered" (cond $zh (slice "拉伸实验" "应力–应变曲线") (slice "Tensile test" "Stress–strain"))
-  "flash" (cond $zh (slice "磁驱动结构" "LED 闪光") (slice "Magnetic switch" "LED flash"))
+  "flash" (cond $zh (slice "磁驻极体" "LED 闪光") (slice "Magnetic electret" "LED flash"))
   "stimulation" (cond $zh (slice "仿真" "组织实验") (slice "Simulation" "Tissue experiment"))
 }}
 {{ $labels = index $labels .clip }}

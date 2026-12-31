@@ -47,7 +47,7 @@
         </div>
         {{ if $example }}
         <div class="area-example">
-          <p class="area-application"><strong>{{ if $zh }}应用示例{{ else }}Application example{{ end }}</strong> {{ $example.application }}</p>
+          <p class="area-application"><strong>{{ if $zh }}代表性工作{{ else }}Featured work{{ end }}</strong> {{ $example.work }}</p>
           {{ partial "research-highlights.html" (dict "clip" $area.clip "caption" $example.caption "paper" (site.GetPage (printf "/publications/%s" $area.paper))) }}
         </div>
         {{ end }}
