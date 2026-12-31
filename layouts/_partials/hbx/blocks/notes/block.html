@@ -5,11 +5,14 @@
     <details>
       <summary>
         <time datetime="{{ .month }}">{{ replace .month "-" "." }}</time>
-        <span lang="en">{{ .title }}<small lang="zh-CN">{{ .subtitle }}</small></span>
+        <span{{ if .subtitle }} lang="en"{{ end }}>{{ .title }}{{ with .subtitle }}<small lang="zh-CN">{{ . }}</small>{{ end }}</span>
       </summary>
       <article>
-        <p class="notes-origin"><em lang="en">{{ .origin }}</em><br><em lang="zh-CN">{{ .source }}</em></p>
+        {{ if .origin }}<p class="notes-origin"><em lang="en">{{ .origin }}</em><br><em lang="zh-CN">{{ .source }}</em></p>{{ end }}
         {{ .text | markdownify }}
+        {{ with .song }}
+          <a class="notes-song" href="{{ .url }}" target="_blank" rel="noopener noreferrer">在 QQ 音乐收听 {{ .name }} ↗</a>
+        {{ end }}
       </article>
     </details>
   {{ end }}
@@ -30,5 +33,8 @@
 .lab-notes small{margin-top:.25rem}
 .lab-notes article{line-height:1.85;padding-bottom:1.5rem}
 .lab-notes article p{margin-bottom:1.15rem}
-.lab-notes .notes-origin{border-left:2px solid #dce4ef;padding-left:1rem;margin:.35rem 0 1.6rem}
+.lab-notes .notes-song{display:inline-block;color:#174e88;background:#f2f6fb;padding:.5rem .9rem;border-radius:.5rem;font-size:.95rem}
+.lab-notes .notes-song:hover{text-decoration:underline}
+.lab-notes article blockquote,.lab-notes .notes-origin{border-left:2px solid #dce4ef;padding-left:1rem;margin:.35rem 0 1.6rem}
+.lab-notes article blockquote{color:#52637a;font-style:italic}
 </style>
