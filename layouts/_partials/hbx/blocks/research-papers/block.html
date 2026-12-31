@@ -1,19 +1,37 @@
 {{ $areas := slice
-  (slice "architected-materials" "materials-horizons-2026" "science-advances-2025")
-  (slice "multifunctional-materials" "advanced-functional-materials-2026" "mechanics-of-materials-2024")
-  (slice "physical-intelligence" "advanced-science-2024" "cmame-2023")
+  (dict "slug" "architected-materials" "clip" "layered" "paper" "science-advances-2025" "papers" (slice "materials-horizons-2026" "science-advances-2025"))
+  (dict "slug" "multifunctional-materials" "clip" "flash" "paper" "advanced-functional-materials-2026" "papers" (slice "advanced-functional-materials-2026" "mechanics-of-materials-2024"))
+  (dict "slug" "physical-intelligence" "clip" "stimulation" "paper" "advanced-science-2024" "papers" (slice "advanced-science-2024" "cmame-2023"))
 }}
-<div class="area-papers" id="publications">
+{{ $examples := .wcBlock.content.examples }}
+{{ $zh := eq site.Language.Lang "zh-cn" }}
+<div class="area-papers{{ if $examples }} lab-motion{{ end }}" id="publications">
+  {{ if $examples }}
+  <div class="motion-heading">
+    <h2>{{ .wcBlock.content.title }}</h2>
+    <button hidden type="button" data-play="{{ if $zh }}播放动画{{ else }}Play animations{{ end }}" data-pause="{{ if $zh }}暂停动画{{ else }}Pause animations{{ end }}"></button>
+  </div>
+  <script defer src="{{ "js/highlights.js" | relURL }}"></script>
+  {{ else }}
   <h2>{{ .wcBlock.content.title }}</h2>
-  {{ range $areas }}
-    {{ $papers := after 1 . }}
-    {{ with site.GetPage (printf "/research/%s" (index . 0)) }}
+  {{ end }}
+  {{ range $area := $areas }}
+    {{ $papers := .papers }}
+    {{ $example := false }}
+    {{ with $examples }}{{ $example = index . $area.slug }}{{ end }}
+    {{ if $example }}{{ $papers = complement (slice .paper) .papers }}{{ end }}
+    {{ with site.GetPage (printf "/research/%s" .slug) }}
       <article>
+        {{ if $example }}
+          {{ partial "research-highlights.html" (dict "clip" $area.clip "caption" $example.caption "paper" (site.GetPage (printf "/publications/%s" $area.paper))) }}
+        {{ else }}
         {{ $diagram := resources.Get (printf "media/research/%s.svg" .File.ContentBaseName) }}
         <img loading="lazy" src="{{ $diagram.RelPermalink }}" alt="{{ .Params.diagram_alt }}" width="180" height="132">
+        {{ end }}
         <div>
           <h3><a href="{{ .RelPermalink }}">{{ .Title }} →</a></h3>
-          <p>{{ .Summary | plainify }}</p>
+          <p>{{ if $example }}{{ $example.summary }}{{ else }}{{ .Summary | plainify }}{{ end }}</p>
+          {{ if $example }}<h4>{{ if $zh }}相关论文{{ else }}Related publication{{ end }}</h4>{{ end }}
           <ul>
             {{ range $papers }}
               {{ with site.GetPage (printf "/publications/%s" .) }}

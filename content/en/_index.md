@@ -48,6 +48,16 @@ sections:
     id: research
     content:
       title: 'Research Areas & Selected Publications'
+      examples:
+        architected-materials:
+          caption: Stretching a layered metamaterial
+          summary: We start with the way a structure should carry loads, deform or absorb energy. We use mechanics and topology optimization to find shapes, material layouts and internal architectures that deliver that response, from metamaterials to lightweight components.
+        multifunctional-materials:
+          caption: A magnetic switch lights an LED
+          summary: We study how materials, sensors and embedded controllers work together. By designing the physical structure and feedback algorithms together, we explore how machines can sense changes in their surroundings and adjust their motion or force.
+        physical-intelligence:
+          caption: Wireless mechanical stimulation of tissue
+          summary: We develop soft robots and biomedical devices that adapt to contact with objects and living tissues. Our work spans flexible materials, wireless actuation and sensing for tasks such as delicate grasping, assistive motion and tissue stimulation.
 
   - block: markdown
     id: openings

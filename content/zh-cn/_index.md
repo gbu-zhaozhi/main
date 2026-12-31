@@ -47,6 +47,16 @@ sections:
     id: research
     content:
       title: '研究方向与代表性论文'
+      examples:
+        architected-materials:
+          caption: 分层超材料的拉伸变形
+          summary: 从期望的承载、变形和吸能表现出发，我们结合力学建模与拓扑优化，反推结构的几何形状、材料分布和内部构型，研究对象从力学超材料延伸到轻量化工程部件。
+        multifunctional-materials:
+          caption: 磁驱动结构翻转，点亮 LED
+          summary: 我们研究材料、传感器和嵌入式控制器如何协同工作。通过联合设计机械结构与反馈算法，让系统感知环境变化，并自主调节运动和作用力。
+        physical-intelligence:
+          caption: 无线磁驱动机器人对组织施加机械刺激
+          summary: 我们研究软体机器人与生物医学器件如何适应不同的接触条件。通过结合柔性材料、无线驱动与感知技术，探索精细抓取、运动辅助和组织刺激等应用。
 
   - block: markdown
     id: openings

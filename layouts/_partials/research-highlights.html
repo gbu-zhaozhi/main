@@ -1,34 +1,14 @@
-{{ $zh := eq site.Language.Lang "zh-cn" }}
-{{ $items := slice
-  (slice "layered" "architected-materials" "science-advances-2025" "Inverse Design" "逆向设计" "Stretching a layered metamaterial" "分层超材料拉伸")
-  (slice "flash" "multifunctional-materials" "advanced-functional-materials-2026" "Cyber-Physical Intelligence" "信息物理智能" "Magnetic actuation lights an LED" "磁驱动结构点亮 LED")
-  (slice "stimulation" "physical-intelligence" "advanced-science-2024" "Biomedical Devices" "自适应生医工器件" "Wireless mechanical stimulation of tissue" "无线磁驱动组织力学刺激")
-}}
-<section class="lab-motion" aria-labelledby="motion-title">
-  <div class="motion-heading">
-    <h3 id="motion-title">{{ if $zh }}研究亮点{{ else }}Research Highlights{{ end }}</h3>
-    <button hidden type="button" data-play="{{ if $zh }}播放动画{{ else }}Play animations{{ end }}" data-pause="{{ if $zh }}暂停动画{{ else }}Pause animations{{ end }}"></button>
-  </div>
-  <div class="motion-grid">
-    {{ range $items }}
-      {{ $path := printf "highlights/%s" (index . 0) }}
-      {{ $title := index . (cond $zh 4 3) }}
-      {{ $caption := index . (cond $zh 6 5) }}
-      {{ $area := site.GetPage (printf "/research/%s" (index . 1)) }}
-      {{ with site.GetPage (printf "/publications/%s" (index . 2)) }}
-        {{ $paper := .RelPermalink }}
-        {{ range .Params.links }}{{ if eq .type "doi" }}{{ $paper = .url }}{{ end }}{{ end }}
-        <div>
-          <a class="motion-frame" href="{{ $area.RelPermalink }}" aria-label="{{ $title }} · {{ $caption }}">
-            <video muted loop playsinline preload="none" width="560" height="420" poster="{{ printf "%s.webp" $path | relURL }}" src="{{ printf "%s.mp4" $path | relURL }}" aria-hidden="true"></video>
-            <span>{{ .Params.publication.name }} · {{ .Date.Year }}</span>
-          </a>
-          <strong><a href="{{ $area.RelPermalink }}">{{ $title }} →</a></strong>
-          <p>{{ $caption }}</p>
-          <a class="motion-paper" href="{{ $paper }}" target="_blank" rel="noopener">{{ .Title }} ↗</a>
-        </div>
-      {{ end }}
-    {{ end }}
-  </div>
-</section>
-<script defer src="{{ "js/highlights.js" | relURL }}"></script>
+{{ $path := printf "highlights/%s" .clip }}
+{{ $caption := .caption }}
+{{ with .paper }}
+  {{ $url := .RelPermalink }}
+  {{ range .Params.links }}{{ if eq .type "doi" }}{{ $url = .url }}{{ end }}{{ end }}
+  <figure>
+    <a class="motion-frame" href="{{ $url }}" target="_blank" rel="noopener" aria-label="{{ .Title }}">
+      <video muted loop playsinline preload="none" width="560" height="420" poster="{{ printf "%s.webp" $path | relURL }}" src="{{ printf "%s.mp4" $path | relURL }}" aria-hidden="true"></video>
+      <span>{{ .Params.publication.name }} · {{ .Date.Year }}</span>
+    </a>
+    <figcaption>{{ $caption }}</figcaption>
+    <a class="motion-paper" href="{{ $url }}" target="_blank" rel="noopener">{{ .Title }} ↗</a>
+  </figure>
+{{ end }}

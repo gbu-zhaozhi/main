@@ -3,7 +3,6 @@
 <div class="lab-intro">
   <h2>{{ if $zh }}课题组简介{{ else }}About Zhao Lab{{ end }}</h2>
   <p class="lab-overview">{{ $c.intro }}</p>
-  {{ partial "research-highlights.html" . }}
   <div class="lab-profile">
     {{ with resources.Get "media/authors/me.jpg" }}
       {{ $portrait := .Fill "320x390 Top webp q90" }}
