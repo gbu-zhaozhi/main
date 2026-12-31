@@ -1,0 +1,27 @@
+{{ $zh := eq site.Language.Lang "zh-cn" }}
+{{ $items := slice
+  (slice "response" "architected-materials" "Inverse Design" "逆向设计" "Under compression, a magnetic field changes how the structure buckles." "同样受压，磁场如何改变结构的屈曲方式？")
+  (slice "flash" "multifunctional-materials" "Cyber-Physical Intelligence" "信息物理智能" "A magnet makes the structure snap through, flashing an LED." "磁铁靠近，软结构突然翻转，点亮 LED。")
+  (slice "wings" "physical-intelligence" "Soft Robotics" "软体机器人" "A magnetic field folds and unfolds the wings of a printed butterfly." "无需导线，磁场就能让打印出的蝴蝶收拢、展开双翼。")
+}}
+<section class="lab-motion" aria-labelledby="motion-title">
+  <div class="motion-heading">
+    <h3 id="motion-title">{{ if $zh }}研究亮点{{ else }}Research Highlights{{ end }}</h3>
+    <button hidden type="button" data-play="{{ if $zh }}播放动画{{ else }}Play animations{{ end }}" data-pause="{{ if $zh }}暂停动画{{ else }}Pause animations{{ end }}"></button>
+  </div>
+  <div class="motion-grid">
+    {{ range $items }}
+      {{ $path := printf "highlights/%s" (index . 0) }}
+      {{ $title := index . (cond $zh 3 2) }}
+      {{ $caption := index . (cond $zh 5 4) }}
+      {{ with site.GetPage (printf "/research/%s" (index . 1)) }}
+        <a href="{{ .RelPermalink }}">
+          <video muted loop playsinline preload="none" width="560" height="420" poster="{{ printf "%s.webp" $path | relURL }}" src="{{ printf "%s.mp4" $path | relURL }}" aria-hidden="true"></video>
+          <strong>{{ $title }} <span aria-hidden="true">→</span></strong>
+          <p>{{ $caption }}</p>
+        </a>
+      {{ end }}
+    {{ end }}
+  </div>
+</section>
+<script defer src="{{ "js/highlights.js" | relURL }}"></script>
