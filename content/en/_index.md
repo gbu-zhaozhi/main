@@ -52,7 +52,7 @@ sections:
         architected-materials:
           caption: Layered metamaterial · Black = test, red = simulation
           application: Layered packaging could absorb impacts in stages to protect precision instruments.
-          summary: We start with the way a structure should carry loads, deform or absorb energy. We use mechanics and topology optimization to find shapes, material layouts and internal architectures that deliver that response, from metamaterials to lightweight components.
+          summary: We study how materials and structures deform, buckle and transfer energy under mechanical loads and magnetic fields. We combine nonlinear mechanics, multiphysics simulation and topology optimization to design material layouts and geometries for a target response.
         multifunctional-materials:
           caption: The LED flashes blue as the structure snaps.
           application: A contactless magnetic switch could signal when a machine guard closes.

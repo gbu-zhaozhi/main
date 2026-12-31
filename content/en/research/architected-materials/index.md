@@ -1,6 +1,6 @@
 ---
-title: 'Inverse Design of Mechanical Structures'
-summary: 'We use topology optimization to find the geometry and material distribution that give a structure the desired stiffness, deformation, or load capacity.'
+title: 'Mechanics and Multiphysics'
+summary: 'We study how materials and structures deform, buckle and transfer energy under mechanical loads and magnetic fields. We combine nonlinear mechanics, multiphysics simulation and topology optimization to design material layouts and geometries for a target response.'
 diagram_alt: 'A target force–displacement curve guides the design of a lattice.'
 date: 2026-10-14
 weight: 20
@@ -19,6 +19,8 @@ tags:
 authors:
   - me
 ---
+We study how materials and structures deform, buckle and transfer energy under mechanical loads and magnetic fields. We combine nonlinear mechanics, multiphysics simulation and topology optimization to design material layouts and geometries for a target response.
+
 **How should a structure be built if it needs to bend easily at first and then stiffen?** In inverse design, we first specify a target force–displacement curve. We simulate how candidate structures respond and optimize their geometry and material distribution to match that curve.
 
 Two design concepts recur in our work. **Layered architectures** let a structure be assembled from simple constituents while exhibiting a response none of them has individually. **Graded porosity** gives a continuous handle on local stiffness, so that deformation can be distributed through a structure instead of concentrated.
@@ -35,6 +37,7 @@ Two design concepts recur in our work. **Layered architectures** let a structure
 - **Extreme nonlinearity by layered materials through inverse design** — *Science Advances*, 11(20), eadr6925 (2025).
 - **A parameterized microstructure spanning the bounds of extremal elastic property space** — *Materials Horizons* (2026, in press).
 - **Tuning buckling behaviors in magnetically active structures: topology optimization and experimental validation** — *Journal of Applied Mechanics*, 90(9), 091006 (2023).
+- [**Topology optimization of hard-magnetic soft materials**](/publications/jmps-2022/) · *Journal of the Mechanics and Physics of Solids*, 158, 104628 (2022).
 - **Additive manufacturing of topology-optimized graded porous structures: an experimental study** — *JOM*, 73, 2022–2030 (2021).
 
 See the [Publications](/en/publications/) page for the complete list.

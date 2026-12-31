@@ -1,7 +1,7 @@
 {{ $areas := slice
-  (dict "slug" "architected-materials" "clip" "layered" "paper" "science-advances-2025" "papers" (slice "materials-horizons-2026" "science-advances-2025"))
-  (dict "slug" "multifunctional-materials" "clip" "flash" "paper" "advanced-functional-materials-2026" "papers" (slice "advanced-functional-materials-2026" "mechanics-of-materials-2024"))
-  (dict "slug" "physical-intelligence" "clip" "stimulation" "paper" "advanced-science-2024" "papers" (slice "advanced-science-2024" "cmame-2023"))
+  (dict "slug" "architected-materials" "clip" "layered" "paper" "science-advances-2025" "papers" (slice "materials-horizons-2026" "extreme-mechanics-letters-2025" "jmps-2022" "science-advances-2025"))
+  (dict "slug" "multifunctional-materials" "clip" "flash" "paper" "advanced-functional-materials-2026" "papers" (slice "advanced-functional-materials-2026" "mechanics-of-materials-2024" "npj-computational-materials-2023" "journal-of-applied-mechanics-2023"))
+  (dict "slug" "physical-intelligence" "clip" "stimulation" "paper" "advanced-science-2024" "papers" (slice "advanced-science-2024" "additive-manufacturing-2025" "cmame-2023" "smo-2021-bone"))
 }}
 {{ $examples := .wcBlock.content.examples }}
 {{ $zh := eq site.Language.Lang "zh-cn" }}
@@ -29,11 +29,11 @@
         <div>
           <h3><a href="{{ .RelPermalink }}">{{ .Title }} →</a></h3>
           <p>{{ if $example }}{{ $example.summary }}{{ else }}{{ .Summary | plainify }}{{ end }}</p>
-          {{ if $example }}<h4>{{ if $zh }}相关论文{{ else }}Related publication{{ end }}</h4>{{ end }}
+          {{ if $example }}<h4>{{ if $zh }}代表性论文{{ else }}Selected publications{{ end }}</h4>{{ end }}
           <ul>
             {{ range $papers }}
               {{ with site.GetPage (printf "/publications/%s" .) }}
-                <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> · <em>{{ .Params.publication.name }}</em> ({{ .Date.Format "2006" }})</li>
+                <li><a href="{{ .RelPermalink }}">{{ .Title }}</a><span class="area-journal">{{ if not $example }} · {{ end }}<em>{{ .Params.publication.name }}</em> ({{ .Date.Format "2006" }})</span></li>
               {{ end }}
             {{ end }}
           </ul>
@@ -47,7 +47,7 @@
         </div>
         {{ if $example }}
         <div class="area-example">
-          <p class="area-application"><strong>{{ if $zh }}潜在应用{{ else }}Potential application{{ end }}</strong> {{ $example.application }}</p>
+          <p class="area-application"><strong>{{ if $zh }}应用示例{{ else }}Application example{{ end }}</strong> {{ $example.application }}</p>
           {{ partial "research-highlights.html" (dict "clip" $area.clip "caption" $example.caption "paper" (site.GetPage (printf "/publications/%s" $area.paper))) }}
         </div>
         {{ end }}

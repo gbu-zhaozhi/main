@@ -1094,7 +1094,7 @@ html.dark .navbar-brand {
 }
 
 /* Homepage research examples */
-.lab-motion article { grid-template-columns:minmax(0,1fr) minmax(16rem,30%); gap:clamp(1.5rem,4vw,3rem); }
+.lab-motion article { grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:clamp(1.5rem,4vw,3rem); align-items:start; }
 .motion-heading { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.6rem; }
 .motion-heading button { font-size:.85rem; color:#47617b; cursor:pointer; padding:.4rem 0; }
 .motion-heading button:hover { text-decoration:underline; }
@@ -1104,7 +1104,10 @@ html.dark .navbar-brand {
 .frame-key span + span { border-left:1px solid #ffffff50; }
 .lab-motion figure small { display:block; color:#53677e; margin-bottom:.22rem; font-size:.79rem; }
 .lab-motion article .area-application { margin:0 0 .75rem; color:#354960; font-size:.9rem; line-height:1.5; }
-.area-application strong { display:block; color:#174e87; margin-bottom:.2rem; }
+.area-example { padding:1rem 1.15rem; background:#f4f7fb; border-radius:1rem; }
+.area-application strong { display:block; color:#174e87; margin-bottom:.3rem; font-size:1rem; }
+.lab-motion .area-example figure { max-width:19.5rem; margin:auto; }
+.lab-motion .area-example .area-application { max-width:19.5rem; margin:0 auto .75rem; }
 .area-patent, .area-patent-id { display:block; margin-top:.35rem; font-size:.94rem; }
 .lab-motion .area-patent-id { color:#50647c; font-size:.85rem; }
 .tissue-example { margin:0 0 .55rem; background:#f3f7fb; border-radius:.65rem; padding:.45rem; }
@@ -1115,8 +1118,11 @@ html.dark .navbar-brand {
 .lab-motion figcaption { margin:.65rem 0 .25rem; font-weight:600; font-size:.94rem; }
 .motion-paper { display:block; font-size:.86rem; line-height:1.45; }
 .lab-motion h4 { margin-top:1.15rem; font-weight:600; font-size:.9rem; color:#50647c; }
-.lab-motion ul { list-style:none; padding:0; }
+.lab-motion ul { padding-left:1.05rem; list-style:disc; }
+.lab-motion li { margin-top:.9rem; line-height:1.5; }
+.lab-motion .area-journal { display:block; margin-top:.15rem; font-size:.86rem; }
+.lab-motion li::marker { color:#7491af; }
 @media(max-width:740px) {
   .lab-motion article { grid-template-columns:1fr; gap:1rem; }
-  .lab-motion .area-example { width:100%; max-width:19rem; margin:auto; }
+  .lab-motion .area-example { width:100%; max-width:22rem; margin:auto; padding:.9rem; }
 }
