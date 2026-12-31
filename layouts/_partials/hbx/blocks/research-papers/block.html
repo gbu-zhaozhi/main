@@ -22,20 +22,13 @@
     {{ if $example }}{{ $papers = complement (slice .paper) .papers }}{{ end }}
     {{ with site.GetPage (printf "/research/%s" .slug) }}
       <article>
-        {{ if $example }}
-          {{ partial "research-highlights.html" (dict "clip" $area.clip "caption" $example.caption "paper" (site.GetPage (printf "/publications/%s" $area.paper))) }}
-        {{ else }}
+        {{ if not $example }}
         {{ $diagram := resources.Get (printf "media/research/%s.svg" .File.ContentBaseName) }}
         <img loading="lazy" src="{{ $diagram.RelPermalink }}" alt="{{ .Params.diagram_alt }}" width="180" height="132">
         {{ end }}
         <div>
           <h3><a href="{{ .RelPermalink }}">{{ .Title }} →</a></h3>
           <p>{{ if $example }}{{ $example.summary }}{{ else }}{{ .Summary | plainify }}{{ end }}</p>
-          {{ if $example }}
-            {{ with $example.application }}
-              <p class="area-application"><strong>{{ if $zh }}应用场景{{ else }}Potential application{{ end }}</strong> {{ . }}</p>
-            {{ end }}
-          {{ end }}
           {{ if $example }}<h4>{{ if $zh }}相关论文{{ else }}Related publication{{ end }}</h4>{{ end }}
           <ul>
             {{ range $papers }}
@@ -44,7 +37,20 @@
               {{ end }}
             {{ end }}
           </ul>
+          {{ if and $example (eq $area.clip "stimulation") }}
+            {{ with site.GetPage "/patents" }}
+              <h4>{{ if $zh }}美国专利申请{{ else }}U.S. patent application{{ end }}</h4>
+              <a class="area-patent" href="{{ .RelPermalink }}">{{ if $zh }}无线磁力机械治疗系统与方法{{ else }}Systems and Methods for Wireless Magnetic Mechanotherapy{{ end }} →</a>
+              <a class="area-patent-id" href="https://patents.google.com/patent/US20250332058A1/en" target="_blank" rel="noopener">US 2025/0332058 A1 ↗</a>
+            {{ end }}
+          {{ end }}
         </div>
+        {{ if $example }}
+        <div class="area-example">
+          <p class="area-application"><strong>{{ if $zh }}潜在应用{{ else }}Potential application{{ end }}</strong> {{ $example.application }}</p>
+          {{ partial "research-highlights.html" (dict "clip" $area.clip "caption" $example.caption "paper" (site.GetPage (printf "/publications/%s" $area.paper))) }}
+        </div>
+        {{ end }}
       </article>
     {{ end }}
   {{ end }}
