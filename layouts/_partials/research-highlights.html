@@ -1,14 +1,22 @@
 {{ $path := printf "highlights/%s" .clip }}
 {{ $caption := .caption }}
+{{ $zh := eq site.Language.Lang "zh-cn" }}
+{{ $labels := dict
+  "layered" (cond $zh (slice "拉伸实验" "应力–应变曲线") (slice "Tensile test" "Stress–strain"))
+  "flash" (cond $zh (slice "磁驱动结构" "LED 闪光") (slice "Magnetic switch" "LED flash"))
+  "stimulation" (cond $zh (slice "仿真" "组织实验") (slice "Simulation" "Tissue experiment"))
+}}
+{{ $labels = index $labels .clip }}
 {{ with .paper }}
   {{ $url := .RelPermalink }}
   {{ range .Params.links }}{{ if eq .type "doi" }}{{ $url = .url }}{{ end }}{{ end }}
   <figure>
     <a class="motion-frame" href="{{ $url }}" target="_blank" rel="noopener" aria-label="{{ .Title }}">
-      <video muted loop playsinline preload="none" width="560" height="420" poster="{{ printf "%s.webp" $path | relURL }}" src="{{ printf "%s.mp4" $path | relURL }}" aria-hidden="true"></video>
-      <span>{{ .Params.publication.name }} · {{ .Date.Year }}</span>
+      <video muted loop playsinline preload="none" width="560" height="328" poster="{{ printf "%s.webp" $path | relURL }}" src="{{ printf "%s.mp4" $path | relURL }}" aria-hidden="true"></video>
+      <span class="frame-key">{{ range $labels }}<span>{{ . }}</span>{{ end }}</span>
     </a>
     <figcaption>{{ $caption }}</figcaption>
+    <small>{{ .Params.publication.name }} · {{ .Date.Year }}</small>
     <a class="motion-paper" href="{{ $url }}" target="_blank" rel="noopener">{{ .Title }} ↗</a>
   </figure>
 {{ end }}

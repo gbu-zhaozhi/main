@@ -1094,18 +1094,25 @@ html.dark .navbar-brand {
 }
 
 /* Homepage research examples */
-.lab-motion article { grid-template-columns:34% minmax(0,1fr); gap:clamp(1.5rem,4vw,3rem); }
+.lab-motion article { grid-template-columns:30% minmax(0,1fr); gap:clamp(1.5rem,4vw,3rem); }
 .motion-heading { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.6rem; }
 .motion-heading button { font-size:.85rem; color:#47617b; cursor:pointer; padding:.4rem 0; }
 .motion-heading button:hover { text-decoration:underline; }
-.motion-frame { position:relative; display:block; }
-.motion-frame video { width:100%; height:auto; aspect-ratio:4/3; border-radius:.85rem; outline:1px solid #16395d1a; outline-offset:-1px; }
-.motion-frame span { position:absolute; bottom:.35rem; left:.45rem; padding:.16rem .45rem; background:#0d2036e8; color:white; font-size:.74rem; line-height:1.45; border-radius:.35rem; }
+.motion-frame { display:block; border-radius:.7rem; overflow:hidden; background:#12253b; }
+.motion-frame video { display:block; width:100%; height:auto; aspect-ratio:70/41; }
+.frame-key { display:grid; grid-template-columns:1fr 1fr; text-align:center; color:white; padding:.25rem 0; font-size:.77rem; font-weight:550; }
+.frame-key span + span { border-left:1px solid #ffffff50; }
+.lab-motion figure small { display:block; color:#53677e; margin-bottom:.22rem; font-size:.79rem; }
+.tissue-example { margin:.85rem 0; background:#f3f7fb; border-radius:.7rem; padding:.8rem 1rem; font-size:.91rem; }
+.tissue-steps { display:grid; grid-template-columns:repeat(3,1fr); text-align:center; color:#174e87; font-size:.8rem; }
+.tissue-steps div { position:relative; }
+.tissue-steps svg { width:4rem; margin:0 auto .2rem; }
+.tissue-steps div + div::before { content:"→"; position:absolute; left:-.5rem; top:.4rem; font-size:1.1rem; }
 .lab-motion figcaption { margin:.65rem 0 .25rem; font-weight:600; font-size:.94rem; }
 .motion-paper { display:block; font-size:.86rem; line-height:1.45; }
 .lab-motion h4 { margin-top:1.15rem; font-weight:600; font-size:.9rem; color:#50647c; }
 .lab-motion ul { list-style:none; padding:0; }
 @media(max-width:740px) {
   .lab-motion article { grid-template-columns:1fr; gap:1rem; }
-  .lab-motion figure { order:2; max-width:26rem; margin:auto; }
+  .lab-motion figure { order:2; width:100%; max-width:18rem; margin:auto; }
 }

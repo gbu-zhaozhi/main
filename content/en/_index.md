@@ -50,10 +50,10 @@ sections:
       title: 'Research Areas & Selected Publications'
       examples:
         architected-materials:
-          caption: Stretching a layered metamaterial
+          caption: Layered metamaterial · Black = test, red = simulation
           summary: We start with the way a structure should carry loads, deform or absorb energy. We use mechanics and topology optimization to find shapes, material layouts and internal architectures that deliver that response, from metamaterials to lightweight components.
         multifunctional-materials:
-          caption: A magnetic switch lights an LED
+          caption: The LED flashes blue as the structure snaps.
           summary: We study how materials, sensors and embedded controllers work together. By designing the physical structure and feedback algorithms together, we explore how machines can sense changes in their surroundings and adjust their motion or force.
         physical-intelligence:
           caption: Wireless mechanical stimulation of tissue

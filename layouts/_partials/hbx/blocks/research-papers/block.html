@@ -31,6 +31,9 @@
         <div>
           <h3><a href="{{ .RelPermalink }}">{{ .Title }} →</a></h3>
           <p>{{ if $example }}{{ $example.summary }}{{ else }}{{ .Summary | plainify }}{{ end }}</p>
+          {{ if and $example (eq $area.clip "stimulation") }}
+            {{ partial "tissue-example.html" $zh }}
+          {{ end }}
           {{ if $example }}<h4>{{ if $zh }}相关论文{{ else }}Related publication{{ end }}</h4>{{ end }}
           <ul>
             {{ range $papers }}
