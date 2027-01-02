@@ -1,6 +1,6 @@
 ---
-title: 'Mechanics and Multiphysics'
-summary: 'We study how materials and structures deform, buckle and transfer energy under mechanical loads and magnetic fields. We combine nonlinear mechanics, multiphysics simulation and topology optimization to design material layouts and geometries for a target response.'
+title: 'Topology Optimization and Inverse Design in Mechanics and Multiphysics'
+summary: 'Starting from a desired response, we ask where to place material and how to connect the parts. We combine topology optimization with nonlinear mechanics and multiphysics simulations to control how structures deform and buckle under mechanical loads and magnetic fields.'
 diagram_alt: 'A target force–displacement curve guides the design of a lattice.'
 date: 2026-10-14
 weight: 20

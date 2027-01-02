@@ -2,8 +2,8 @@
 {{ $caption := .caption }}
 {{ $zh := eq site.Language.Lang "zh-cn" }}
 {{ $labels := dict
-  "layered" (cond $zh (slice "拉伸实验" "应力–应变曲线") (slice "Tensile test" "Stress–strain"))
-  "flash" (cond $zh (slice "磁驻极体" "LED 闪光") (slice "Magnetic electret" "LED flash"))
+  "iterations" (cond $zh (slice "拓扑优化迭代" "应力–应变曲线") (slice "Design iterations" "Stress–strain"))
+  "film" (cond $zh (slice "三维磁性薄膜" "磁场 · 电荷 · 电流") (slice "3D magnetic film" "Field · Charge · Current"))
   "stimulation" (cond $zh (slice "仿真" "组织实验") (slice "Simulation" "Tissue experiment"))
 }}
 {{ $labels = index $labels .clip }}

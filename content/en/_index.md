@@ -50,13 +50,13 @@ sections:
       title: 'Research Areas & Selected Publications'
       examples:
         architected-materials:
-          caption: Layered metamaterial · Black = test, red = simulation
-          work: We used inverse design to combine layers into a metamaterial with a prescribed nonlinear stress–strain response.
-          summary: We study how materials and structures deform, buckle and transfer energy under mechanical loads and magnetic fields. We combine nonlinear mechanics, multiphysics simulation and topology optimization to design material layouts and geometries for a target response.
+          caption: The red stress–strain curve approaches the green target points.
+          work: At each iteration, we adjust the shape of two soft layers and the positions of their connecting pins to match a target tensile response.
+          summary: Starting from a desired response, we ask where to place material and how to connect the parts. We combine topology optimization with nonlinear mechanics and multiphysics simulations to control how structures deform and buckle under mechanical loads and magnetic fields.
         multifunctional-materials:
-          caption: Battery-free LED powered by a magnetic electret
-          work: A magnetic field triggers snap-through in a hard-magnetic soft electret. The resulting current passes through a rectifier and lights an LED without a battery.
-          summary: Intelligence emerges from mechanics. We combine the physical intelligence of materials and structures with embedded sensing and feedback control. In a soft gripper, compliant fingers naturally conform to an object while the controller uses sensor feedback to adjust grip force.
+          caption: Schematic based on Fig. 3 · Traces scaled separately. Current is estimated from the slope of the charge curve, not measured directly.
+          work: A magnetic field B bends the film, changing the charge Q on the electrode. As the charge peaks, the current I crosses zero and reverses direction.
+          summary: Intelligence can emerge from mechanics. We study how structures adapt and use topology optimization to encode responses in their geometry and magnetization. In a soft gripper, flexible fingers conform to an object while a controller uses deformation signals to adjust grip force.
         physical-intelligence:
           caption: Wireless mechanical stimulation of tissue
           work: For wireless magnetic mechanotherapy, we used an external magnetic field to control how a soft robot stretches and compresses isolated tissue.
