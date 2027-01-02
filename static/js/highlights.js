@@ -33,6 +33,15 @@
     }
     update();
   });
-  videos.forEach(video => observer.observe(video));
+  videos.forEach(video => {
+    const stages = video.parentElement.querySelectorAll("[data-start]");
+    video.addEventListener("timeupdate", () => {
+      stages.forEach((stage, i) => {
+        const end = stages[i + 1]?.dataset.start ?? Infinity;
+        stage.classList.toggle("active", video.currentTime >= stage.dataset.start && video.currentTime < end);
+      });
+    });
+    observer.observe(video);
+  });
   update();
 })();

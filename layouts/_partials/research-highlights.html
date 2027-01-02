@@ -2,19 +2,20 @@
 {{ $caption := .caption }}
 {{ $zh := eq site.Language.Lang "zh-cn" }}
 {{ $labels := dict
-  "iterations" (cond $zh (slice "拓扑优化迭代" "应力–应变曲线") (slice "Design iterations" "Stress–strain"))
-  "film" (cond $zh (slice "三维磁性薄膜" "磁场 · 电荷 · 电流") (slice "3D magnetic film" "Field · Charge · Current"))
-  "stimulation" (cond $zh (slice "仿真" "组织实验") (slice "Simulation" "Tissue experiment"))
+  "layers-si" (cond $zh (slice "拓扑优化" "拉伸加载" "卸载曲线") (slice "Optimization" "Loading" "Unloading"))
+  "film-fig3" (cond $zh (slice "优化设计" "薄膜实验" "输出电荷") (slice "Design" "Film test" "Charge"))
+  "robot-si" (cond $zh (slice "拓扑优化" "组织实验" "位移分布") (slice "Optimization" "Tissue test" "Displacement"))
 }}
+{{ $starts := index (dict "layers-si" (slice 0 6 13) "film-fig3" (slice 0 6 11) "robot-si" (slice 0 6 12)) .clip }}
 {{ $labels = index $labels .clip }}
 {{ with .paper }}
   {{ $url := .RelPermalink }}
   {{ range .Params.links }}{{ if eq .type "doi" }}{{ $url = .url }}{{ end }}{{ end }}
   <figure>
-    {{ if eq $.clip "stimulation" }}{{ partial "tissue-example.html" $zh }}{{ end }}
+    {{ if eq $.clip "robot-si" }}{{ partial "tissue-example.html" $zh }}{{ end }}
     <a class="motion-frame" href="{{ $url }}" target="_blank" rel="noopener" aria-label="{{ .Title }}">
       <video muted loop playsinline preload="none" width="560" height="328" poster="{{ printf "%s.webp" $path | relURL }}" src="{{ printf "%s.mp4" $path | relURL }}" aria-hidden="true"></video>
-      <span class="frame-key">{{ range $labels }}<span>{{ . }}</span>{{ end }}</span>
+      <span class="frame-key">{{ range $i, $label := $labels }}<span data-start="{{ index $starts $i }}"{{ if eq $i 0 }} class="active"{{ end }}>{{ $label }}</span>{{ end }}</span>
     </a>
     <figcaption>{{ $caption }}</figcaption>
     <small>{{ .Params.publication.name }} · {{ .Date.Year }}</small>
